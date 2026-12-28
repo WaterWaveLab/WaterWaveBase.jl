@@ -68,8 +68,8 @@ end
         @test all(isapprox.(evaluate(inputs), T.(reference(inputs)); rtol = 8eps(T)))
     end
     @test phase_speed(0., 1e300, 1e300) ≈ 1e300 rtol = 8eps()
-    # Extreme BigFloat exponents must not overflow internal Int64 exponent arithmetic.
-    k_big = ldexp(BigFloat(1), 3 * Int64(2)^60)
+    # Extreme BigFloat exponents must not overflow internal exponent arithmetic (32-bit Clong on Windows, 64-bit on Unix).
+    k_big = ldexp(BigFloat(1), Clong(fld(3 * exponent(floatmax(BigFloat)), 4)))
     c_big = phase_speed(k_big, BigFloat(Inf), BigFloat(1))
     cg_big = group_speed(k_big, BigFloat(Inf), BigFloat(1))
     @test isfinite(c_big) && c_big > 0

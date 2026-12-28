@@ -427,7 +427,7 @@ function tail_share(::Type{W}, k, variance, k_max::W, k_max_orig::Real,
         for (q, v) in zip(k, variance)
             qf = W(q)
             iszero(qf) && continue
-            vf = ldexp(W(v), scale_shift)
+            vf = ldexp_safe(W(v), scale_shift)
             iszero(vf) && continue
             total += vf
             in_tail = abs(qf - k_cut) <= tol ? exact_in_tail(q, k_max_orig, tail_fraction) : (qf >= k_cut)

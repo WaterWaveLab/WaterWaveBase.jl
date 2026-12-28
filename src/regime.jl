@@ -321,7 +321,7 @@ function wrong_share(error, level, k, variance, d)
         bad = good = zero(W)
         for (q, v) in zip(k, variance)
             (iszero(q) || iszero(v)) && continue
-            vf = ldexp(oftype(d, v), scale_shift)
+            vf = ldexp_safe(oftype(d, v), scale_shift)
             x = q * d
             e = oftype(d, error(x))
             if abs(e) <= level

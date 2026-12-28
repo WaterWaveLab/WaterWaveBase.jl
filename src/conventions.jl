@@ -157,13 +157,22 @@ end
 
 # Safely scale a finite positive value m by 2^e (with Int128 exponent e), clamping overflow to Inf
 # and underflow to zero without overflowing Int in ldexp.
-@inline exp_widen(::Type{<:Base.IEEEFloat}, n::Int) = n
-@inline exp_widen(::Type, n::Int) = Int128(n)
+# On IEEE floats keep exponent arithmetic in Int so GPU kernels (OpenCL/JLArrays) never emit i128.
+# On wider types such as BigFloat, widen exponents to Int128 to prevent overflow, and pass Clong to
+# ldexp on BigFloat so Windows (where Clong is Int32) calls MPFR directly instead of exp2(BigFloat(e)).
+@inline exp_widen(::Type{<:Base.IEEEFloat}, n::Integer) = Int(n)
+@inline exp_widen(::Type, n::Integer) = Int128(n)
 
-@inline ldexp_safe(m::T, e::Int) where {T <: AbstractFloat} = iszero(e) ? m : ldexp(m, e)
+@inline ldexp_safe(m::T, e::Int) where {T <: Base.IEEEFloat} = iszero(e) ? m : ldexp(m, e)
 
-@inline function ldexp_safe(m::T, e::Int128) where {T <: AbstractFloat}
+@inline function ldexp_safe(m::T, e::Integer) where {T <: AbstractFloat}
     iszero(e) && return m
+    if T === BigFloat
+        if typemin(Clong) <= e <= typemax(Clong)
+            return ldexp(m, Clong(e))
+        end
+        return e > 0 ? T(Inf) : zero(T)
+    end
     if typemin(Int) <= e <= typemax(Int)
         return ldexp(m, Int(e))
     end
@@ -223,8 +232,8 @@ function scaled_speed(k, d, g, σ, ρ, x)
     cut = -exp_widen(T, 2) * exp_widen(T, precision(T)) - exp_widen(T, 16)
     dq = eq - e
     dg = egw - e
-    q = iszero(mq) || dq < cut ? zero(T) : ldexp(mq, Int(dq))
-    force = (dg < cut ? zero(T) : ldexp(mg, Int(dg))) + q
+    q = iszero(mq) || dq < cut ? zero(T) : ldexp_safe(mq, dq)
+    force = (dg < cut ? zero(T) : ldexp_safe(mg, dg)) + q
     if x < 1
         md, ed = frexp(d)
         eh = exp_widen(T, ed)
@@ -341,10 +350,8 @@ function wavenumber(ω::Real, depth::Real, g::Real;
     T = typeof(ω)
     W = T === Float16 || T === Float32 ? Float64 : T
     y, s = scaled_wavenumber(W(ω), W(d), W(g), W(σ), W(ρ))
-    if typemin(Int) <= s <= typemax(Int)
-        k = T(ldexp(y, Int(s)))
-        isfinite(k) && k > 0 && return k
-    end
+    k = T(ldexp_safe(y, s))
+    isfinite(k) && k > 0 && return k
     throw(ArgumentError(lazy"At ω = $ω the wavenumber vanishes or overflows in $T. Change units or use a wider type such as BigFloat."))
 end
 
@@ -370,17 +377,17 @@ function scaled_wavenumber(ω, d, g, σ, ρ)
     h = isinf(d) ? 0 : min(0, s + ed)
     a = s + h - G
     b = 3s + h - C
-    A = a < -2p - 16 ? zero(g) : ldexp(mg, Int(a))
-    B = iszero(σ) || b < -2p - 16 ? zero(σ) : ldexp(mσ / mρ, Int(b))
+    A = a < -2p - 16 ? zero(g) : ldexp_safe(mg, a)
+    B = iszero(σ) || b < -2p - 16 ? zero(σ) : ldexp_safe(mσ / mρ, b)
     r = isinf(d) ? p + 6 : s + ed
-    x = abs(r) > p + 5 ? md : ldexp(md, Int(r))
+    x = abs(r) > p + 5 ? md : ldexp_safe(md, r)
 
     lo, hi = one(ω) / 16, 16one(ω)
     target = mω * mω
     for _ in 1:p+8
         y = (lo + hi) / 2
         # Evaluate 2^(-h) tanh(kd) or its shallow or deep limit.
-        factor = r < -p - 5 ? md * y : r > p + 5 ? one(y) : ldexp(tanh(x * y), Int(-h))
+        factor = r < -p - 5 ? md * y : r > p + 5 ? one(y) : ldexp_safe(tanh(x * y), -h)
         value = (A + B * y * y) * y * factor
         value == target && return y, s
         if value < target
