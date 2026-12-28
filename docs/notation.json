@@ -1,0 +1,8 @@
+{"waves":[
+["x","Horizontal position","m"],["z","Vertical position","m"],
+["η","Surface elevation","m"],["a","Amplitude, half the height","m"],["d","Depth at rest","m"],["H","Total depth","m"],
+["g","Gravity magnitude","m/s²"],["ρ","Density","kg/m³"],["σ","Surface tension","N/m"],
+["Φ","Velocity potential","m²/s"],["ψ","Surface trace","m²/s"],["V","Horizontal velocity","m/s"],["W","Upward velocity","m/s"],
+["t","Time","s"],["k","Angular wavenumber","rad/m"],["λ","Wavelength","m"],["ω","Angular frequency","rad/s"],
+["c","Phase speed","m/s"],["c_g","Group speed","m/s"],["Ur","Ursell number","1"],["ℋ","Energy in three dimensions","J"],["P","Horizontal momentum","kg m/s"]
+]}

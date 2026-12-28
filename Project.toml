@@ -1,0 +1,9 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaterWaveBase"
+uuid = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+authors = ["Dr. Denys Dutykh"]
+version = "0.1.0"
+
+[compat]
+julia = "1.10"

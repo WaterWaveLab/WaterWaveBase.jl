@@ -1,0 +1,29 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaterWaveBase.jl
+
+> Compute linear wave frequencies and speeds, describe the water domain, declare symmetries, matrix-free tangent, adjoint and Taylor-jet operators with binomial checkpointing, monitor mixed-precision escalation, and give solvers common names for fields, invariants and mesh interchange.
+
+Use Julia 1.10 or later with WaterWaveBase in the active environment.
+
+```julia
+using WaterWaveBase
+k = 2π / 20
+@assert group_speed(k, Inf, 9.81) ≈ phase_speed(k, Inf, 9.81) / 2
+```
+
+In the Julia REPL, open `?group_speed` for the speed of a packet in metres per second. Open `?WaterWaveBase` for an overview.
+
+## Documentation
+
+- [Online documentation](https://waterwavelab.org/docs/WaterWaveBase/): Searchable HTML pages, plain-text Markdown twins, executable examples and [manual.pdf](https://waterwavelab.org/docs/WaterWaveBase/manual.pdf).
+- [Online plain-text index](https://waterwavelab.org/docs/WaterWaveBase/llms.txt): Full plain-text map of all generated documentation pages.
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/README.md): Install and run a deep-water wave, checkpointing plan and mixed-precision escalation check.
+- [Agent skill](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/agent/SKILL.md): Concise conventions, units, error modes and call patterns.
+- [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/AGENTS.md): Conventions, tutorial map and test commands.
+- [Verification](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/VALIDATION.md): Summary of mathematical checks and test commands.
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/src/WaterWaveBase.jl): Module help and full public export list.
+- [Tutorial 1: Shoaling](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_shoaling.jl): Dispersion inversion, intermediate-water group-speed peak, capillary density trap and nondimensional scaling.
+- [Tutorial 2: Regimes](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_regime.jl): Broadband Pierson–Moskowitz regime selection, custom BBM dispersion guard and bimodal seas.
+- [Tutorial 3: Solver and adjoint](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_solver.jl): Complex envelope solver with symmetries, exact real adjoint, Taylor jets, 4-slot checkpointing and export schemas.
+- [Tutorial 4: Mixed precision](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_precision.jl): Widened Float64 accumulators, spectral-tail escalation, conditioning cliffs and exhausted GPU ladders.
