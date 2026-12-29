@@ -92,10 +92,12 @@ surface_elevation(problem, state) = surface_elevation(state)
     surface_potential(problem, state)
     surface_potential(state)
 
-Return the velocity potential `ψ` at the free surface in m²/s. The gradient
-of the full potential in the fluid gives velocity. Its zero is arbitrary.
-Define either form if the solver computes a potential and call the first,
-which falls back on the second.
+Return the velocity potential `ψ` at the free surface in m²/s, the canonical
+conjugate variable to surface elevation in [Zakharov (1968)](@cite:Zakharov1968),
+p. 190, and [Lannes (2013)](@cite:Lannes2013), pp. 4–5. The gradient of the
+full potential in the fluid gives velocity. Its zero is arbitrary. Define
+either form if the solver computes a potential and call the first, which falls
+back on the second.
 
 ```jldoctest
 using WaterWaveBase
@@ -139,7 +141,9 @@ Return the surface flux per unit horizontal area in m/s for a graph.
 For horizontal velocity `u` and upward velocity `w`, the kinematic condition
 gives `w − u⋅∇η = ∂η/∂t`. This is `normal_velocity` multiplied by
 `√(1 + |∇η|²)`. With a fixed bed and homogeneous impermeability conditions
-the flux equals `G(η)ψ` for surface potential `ψ`. A moving bed contributes
+the flux equals `G(η)ψ` for surface potential `ψ`, see
+[Craig and Sulem (1993)](@cite:Craig1993), pp. 74–75, Eqs. (2.4)–(2.5), and
+[Lannes (2013)](@cite:Lannes2013), pp. 4–5. A moving bed contributes
 an additional flux even at zero potential. For a folded surface use
 `normal_velocity` at the surface nodes instead.
 
@@ -285,10 +289,12 @@ potential_energy(problem, state) = throw(NotImplementedError(:potential_energy, 
     energy(problem, state)
 
 Return the Hamiltonian `ℋ`, the sum of kinetic and potential energy in the
-whole domain. Call its average over the area `mean_energy` in your own results.
-Define those two functions or supply `energy` directly. The sum uses the
-solver's energy units (typically J or J/m) and potential energy zero.
-Here the two fields are measured in units with `g = ρ = 1`.
+whole domain (see [Zakharov (1968)](@cite:Zakharov1968), p. 190, Eq. (1.6),
+and [Lannes (2013)](@cite:Lannes2013), p. 5). Call its average over the area
+`mean_energy` in your own results. Define those two functions or supply
+`energy` directly. The sum uses the solver's energy units (typically J or J/m)
+and potential energy zero. Here the two fields are measured in units with
+`g = ρ = 1`.
 
 ```jldoctest
 using WaterWaveBase
@@ -309,8 +315,10 @@ energy(Mode(), (η = 3, ψ = -4))
 Return horizontal momentum or impulse, positive along each horizontal
 axis: a number in kg/s per unit width in one horizontal dimension and the
 pair `(P_x, P_y)` in kg m/s in two. For a periodic potential flow over a flat
-bed `P_x = ρ ∫ η ψ_x dX`, with the surface potential `ψ`. Define this for
-solvers with horizontal translation symmetry and state any scaling by density.
+bed `P_x = ρ ∫ η ψ_x dX`, with the surface potential `ψ` of
+[Zakharov (1968)](@cite:Zakharov1968), p. 190, and
+[Lannes (2013)](@cite:Lannes2013), pp. 4–5. Define this for solvers with
+horizontal translation symmetry and state any scaling by density.
 
 ```jldoctest
 using WaterWaveBase
@@ -400,8 +408,11 @@ Reverse the motion in place, so that a second run of the same duration
 leads back to the reversed start. Define this for a reversible solver. Where
 the state holds a velocity in m/s or a potential in m²/s, change its sign
 and leave the surface alone. A wave that travels one way only, as in the
-Korteweg–de Vries equation, is mirrored at the first point of its grid, which
-conjugates its Fourier coefficients. A complex envelope is conjugated itself.
+Korteweg–de Vries equation of [Korteweg and de Vries (1895)](@cite:Korteweg1895),
+p. 428, is mirrored at the first point of its grid, which conjugates its
+Fourier coefficients. A complex wave envelope, as in
+[Zakharov (1968)](@cite:Zakharov1968), p. 192, and
+[Hasimoto and Ono (1972)](@cite:Hasimoto1972), p. 807, is conjugated itself.
 The solver specifies the return value, here the updated state.
 
 ```jldoctest

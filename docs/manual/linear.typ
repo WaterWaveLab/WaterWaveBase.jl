@@ -16,7 +16,7 @@ For the mode with phase $θ=bold(k) dot X-ω t$ the corresponding real pair is
 $ η=a cos θ, quad ψ=(a ω)/M sin θ. $ <travelling>
 Differentiating at fixed $X$ gives $η_t=a ω sin θ$ and confirms the phase sign used at the first gauge. At $k=0$ the trace is spatially constant, $M=0$ and the elevation is constant. The mean potential may drift in the chosen gauge. The zero frequency describes no oscillation.
 
-For gravity alone Laplace stated this dispersion relation in 1776, Poisson derived it soundly in 1818 and Airy gave the theory its usual form in 1841, see #cite(<Craik2004>,supplement:[pp. 3, 6, 19]). See #cite(<Lannes2013>,supplement:[pp. 15, 22, Eqs. (1.22)–(1.23), (1.33)]) for the frequency and group velocity.
+For gravity alone Laplace stated this dispersion relation in 1776, Poisson derived it soundly in 1818 and Airy gave the theory its usual form in 1841, see #cite(<Craik2004>,supplement:[pp. 3, 6, 19]). Thomson first analysed capillary ripples in 1871, see #cite(<Craik2005>,supplement:[p. 36]), and both restoring mechanisms stand together in #cite(<Whitham1974>,supplement:[p. 403, Eq. (12.1)]). See #cite(<Lannes2013>,supplement:[pp. 15, 22, Eqs. (1.22)–(1.23), (1.33)]) for the frequency and group velocity.
 
 == A check on amplitude <partition>
 
@@ -32,7 +32,7 @@ A gauge in 15 metres of water records a swell with a period of 12 seconds. This 
 
 #example("swell")
 
-A long wave would cover $T sqrt(g d)=#number("swellLong")$ metres in one period, ten more than the true wavelength. It would give $k d=#number("swellLongDepth")$, below the limit #number("kdvOne") of @limits-table up to which the equation of Korteweg and de Vries moves a small wave with an error of less than one per cent. The true value lies above this limit.
+A long wave would cover $T sqrt(g d)=#number("swellLong")$ metres in one period, ten more than the true wavelength. It would give $k d=#number("swellLongDepth")$, below the limit #number("kdvOne") of @limits-table up to which the equation of Korteweg and de Vries (see #cite(<Boussinesq1877>,supplement:[p. 360]) and #cite(<Korteweg1895>,supplement:[p. 428])) moves a small wave with an error of less than one per cent. The true value lies above this limit.
 
 #proposition[Let $F(k)$ be the right side of @dispersion with $g>0$, $τ ⩾ 0$ and $0<d ⩽ ∞$. For each $ω ⩾ 0$ exactly one $k ⩾ 0$ satisfies $F(k)=ω^2$. For $ω>0$ it lies between $2^(s-4)$ and $2^(s+4)$ with an integer $s$ that depends on the binary exponents of the data alone.] <bracket>
 
@@ -85,7 +85,7 @@ In deep water use $t=1$ and omit the last term. Before each update check the res
 
 == Why can a crest run through a packet? <packet>
 
-Follow a point of constant phase in the direction of $bold(k)$. Differentiation gives its speed $c=ω/k$. Now take two waves of equal amplitude travelling along $x$ with wavenumbers $k_±=k±δ$, $0<δ<k$, and frequencies $ω_±$. The sum of their elevations divided by twice the amplitude is
+Follow a point of constant phase in the direction of $bold(k)$. Differentiation gives its speed $c=ω/k$. Now take two waves of equal amplitude travelling along $x$ with wavenumbers $k_±=k±δ$, $0<δ<k$, and frequencies $ω_±$ (the superposition argument posed by Stokes in 1876 and developed by Reynolds and Rayleigh, see #cite(<Craik2005>,supplement:[p. 36])). The sum of their elevations divided by twice the amplitude is
 $ cos(δ x - (ω_+ - ω_-)/2 t) cos(k x - (ω_+ + ω_-)/2 t). $
 The first factor modulates the second (@fig-beats). Its maxima move at $(ω_+ - ω_-)/(2δ)$, which tends to $c_g=ω'(k)$ as $δ$ tends to zero. For a narrow band, Taylor expansion around $k$ gives this same translation of the modulation while the quadratic phase remainder is small. More precisely, for offsets at most $δ$ the neglected phase is at most $abs(t)δ^2 max abs(ω'')/2$ on the band. A broad pulse can spread.
 
@@ -105,7 +105,7 @@ At finite depth put $B=τ/(g d^2)$, so $χ=B ξ^2$. The squared phase speed divi
 $ c^2/(g d) = 1+(B-1/3)ξ^2 + (2/15-B/3)ξ^4+O(ξ^6). $ <shallow>
 Both speeds tend to $sqrt(g d)$. Their leading relative corrections are $(B-1\/3)ξ^2/2$ for a crest and three times that for a packet, by differentiating $k c$. At $B=1\/3$ the coefficient of $ξ^4$ in @shallow is $1\/45$, so these corrections begin with $ξ^4/90$ and $ξ^4/18$.
 
-As $ξ$ grows, $1-tanh ξ=2/(e^(2ξ)+1)$ and $ξ/sinh(2ξ)$ tends to zero. At short wavelengths gravity alone gives $ω ∼ sqrt(g k)$, $c ∼ sqrt(g/k)$ and $c_g ∼ c/2$. With positive tension the corresponding limits are $ω ∼ sqrt(τ) k^(3/2)$, $c ∼ sqrt(τ k)$ and $c_g ∼ 3c/2$. At infinite depth use $tanh(k d)=1$ for all $k>0$. Both speeds then diverge as $k$ tends to zero, with the gravity asymptotes just given. Taking depth to infinity first gives a long-wave ratio of $1\/2$. Taking wavelength to infinity first gives one.
+As $ξ$ grows, $1-tanh ξ=2/(e^(2ξ)+1)$ and $ξ/sinh(2ξ)$ tends to zero. At short wavelengths gravity alone gives $ω ∼ sqrt(g k)$, $c ∼ sqrt(g/k)$ and $c_g ∼ c/2$, while positive tension gives $ω ∼ sqrt(τ) k^(3/2)$, $c ∼ sqrt(τ k)$ and $c_g ∼ 3c/2$, see #cite(<Whitham1974>,supplement:[p. 405]). At infinite depth use $tanh(k d)=1$ for all $k>0$. Both speeds then diverge as $k$ tends to zero, with the gravity asymptotes just given. Taking depth to infinity first gives a long-wave ratio of $1\/2$. Taking wavelength to infinity first gives one.
 
 == Is three halves an upper bound? <bounds>
 
@@ -121,7 +121,7 @@ Indeed the quotient is $1/ξ^2 + 4/3$ plus a series of even powers with positive
 
 == Where is the slowest wave? <minima>
 
-At finite depth one number, $B$, decides the shape of both speed curves (@fig-speeds). For $σ>0$ let $ℓ=sqrt(τ/g)$ be the capillary length. The transition $B=1\/3$ corresponds to $d=sqrt(3)ℓ$.
+At finite depth one number, $B$, decides the shape of both speed curves (@fig-speeds), extending the deep-water capillary–gravity minimum of Thomson (see #cite(<Craik2005>,supplement:[p. 36]) and #cite(<Whitham1974>,supplement:[pp. 403–405])). For $σ>0$ let $ℓ=sqrt(τ/g)$ be the capillary length. The transition $B=1\/3$ corresponds to $d=sqrt(3)ℓ$.
 
 #proposition[Let $g>0$, $0<d<∞$ and $σ ⩾ 0$. With gravity alone both speeds decrease strictly for $k>0$. For $B ⩾ 1\/3$ both increase strictly. For $0<B<1\/3$ each decreases to a unique minimum and then increases. In that case the minimum of $c_g$ lies at a smaller wavenumber than the minimum of $c$.] <shape>
 

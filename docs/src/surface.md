@@ -13,11 +13,11 @@ Call [`domain`](@ref) for geometry and [`bathymetry`](@ref) for depth. For a mov
 
 On the grid of a rectangle x runs along the first axis of an array and y along the second, so that `size(η) == domain(problem).sizes`. Return the two components of [`momentum`](@ref) as a pair.
 
-For a folded surface read [`surface_nodes`](@ref) in order along the curve. A question for the elevation that has several answers should throw [`OverturningSurfaceError`](@ref). An envelope needs its carrier, phase and reconstruction rule before it gives an elevation.
+For a folded surface read [`surface_nodes`](@ref) in order along the curve. A question for the elevation that has several answers should throw [`OverturningSurfaceError`](@ref). An envelope needs its carrier, phase and reconstruction rule before it gives an elevation, as in the nonlinear Schrödinger modulation equations of [Zakharov1968](@cite), p. 192, and [Hasimoto1972](@cite), p. 807.
 
 ## Compare fluxes
 
-The outward unit normal gives [`normal_velocity`](@ref). On a graph multiply this by `√(1 + |∇η|²)` to obtain [`dirichlet_neumann`](@ref), the flux per horizontal area. It equals `η_t` on a material surface. The usual linear operator on ψ assumes an impermeable fixed bed. A moving bed contributes its own forcing. See [trace](@manual).
+The outward unit normal gives [`normal_velocity`](@ref). On a graph multiply this by `√(1 + |∇η|²)` to obtain [`dirichlet_neumann`](@ref), the flux per horizontal area. It equals `η_t` on a material surface. The usual linear operator `G(η)` on the canonical surface potential `ψ` assumes an impermeable fixed bed, see [Zakharov1968](@cite), p. 190, [Craig1993](@cite), pp. 74–75, Eqs. (2.4)–(2.5), and [Lannes2013](@cite), pp. 4–5, Eqs. (1.1)–(1.4). A moving bed contributes its own forcing. See [trace](@manual).
 
 ## Which velocity does the trace give?
 
@@ -25,7 +25,7 @@ Let `U` be the velocity of the fluid at the surface, with the horizontal part `V
 
 ## Compare integrals
 
-On a fixed impermeable bed with periodic sides or fixed impermeable walls, both [`volume`](@ref) and [`excess_volume`](@ref) are constant. In deep water the first is infinite. At a moving bed the second can change even in a sealed tank. For an unforced potential flow, [`energy`](@ref) includes the surface energy if tension is present. A wall or a sloping bed can take horizontal [`momentum`](@ref) from the water. See [balances](@manual) for the boundary assumptions.
+On a fixed impermeable bed with periodic sides or fixed impermeable walls, both [`volume`](@ref) and [`excess_volume`](@ref) are constant. In deep water the first is infinite. At a moving bed the second can change even in a sealed tank. For an unforced potential flow, [`energy`](@ref) gives the canonical Hamiltonian including surface energy when tension is present, see [Zakharov1968](@cite), p. 190, Eq. (1.6), and [Lannes2013](@cite), p. 5. A wall or a sloping bed can take horizontal [`momentum`](@ref) from the water. See [balances](@manual) for the boundary assumptions.
 
 For a potential flow without a current over a flat bed the momentum along a periodic direction x is `P = ρ ∫ η ψₓ dX = −ρ ∫ ψ ηₓ dX`, with `X` the horizontal coordinates. A small wave `η = a cos(kx − ωt)` with positive `k` and `ω` travels towards positive x and has positive momentum, its energy divided by its phase speed `ω/k`. See [momentum-law](@manual) for the proof.
 

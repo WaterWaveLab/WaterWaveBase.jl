@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Public names for symmetries, operators and precision
 
-Declare continuous and discrete symmetries, apply matrix-free tangent, adjoint and Taylor-jet operators, plan optimal binomial checkpointing schedules and configure automatic mixed-precision escalation.
+Declare continuous and discrete symmetries, apply matrix-free tangent, adjoint and Taylor-jet operators, plan optimal binomial checkpointing schedules and configure automatic mixed-precision escalation. These contracts follow [Beyn2014a](@cite), [Budanur2015](@cite), [Najah1998](@cite), [Griewank2000](@cite), [Griewank2003](@cite), [Higham2002](@cite) and [Klower2020](@cite).
 
 ## Symmetries
 

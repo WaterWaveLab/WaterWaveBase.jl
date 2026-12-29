@@ -6,10 +6,11 @@
 Return the binomial capacity `β(s, t) = C(s + t, s)`, the largest number of
 time steps that an optimal reverse-adjoint schedule can reverse using at most
 `s = checkpoints` stored states and at most `t = repetitions` extra forward
-evaluations per step. Return `0` whenever `checkpoints < 0` or
-`repetitions < 0`. Arithmetic uses the promoted integer type of the inputs
-(widening `Bool` to `Int`); pass `Int` or `BigInt` when narrower types such as
-`Int8` would overflow.
+evaluations per step, see [Griewank and Walther (2000)](@cite:Griewank2000),
+pp. 19–35, and [Griewank (2003)](@cite:Griewank2003), pp. 350–359. Return `0`
+whenever `checkpoints < 0` or `repetitions < 0`. Arithmetic uses the promoted
+integer type of the inputs (widening `Bool` to `Int`); pass `Int` or `BigInt`
+when narrower types such as `Int8` would overflow.
 
 ```jldoctest
 using WaterWaveBase
@@ -108,9 +109,11 @@ end
 """
     CheckpointingPlan(steps, checkpoints)
 
-Compute the exact Griewank–Walther optimal binomial checkpointing metadata for
-reversing `steps ⩾ 1` forward steps using at most `checkpoints` stored state
-slots (`checkpoints ⩾ 1` whenever `steps ⩾ 2`, and `checkpoints ⩾ 0` when
+Compute the exact optimal binomial checkpointing metadata of
+[Griewank and Walther (2000)](@cite:Griewank2000), pp. 25–34, and
+[Griewank (2003)](@cite:Griewank2003), p. 353, Lemma 4.1, for reversing
+`steps ⩾ 1` forward steps using at most `checkpoints` stored state slots
+(`checkpoints ⩾ 1` whenever `steps ⩾ 2`, and `checkpoints ⩾ 0` when
 `steps == 1`). The fields are `steps`, `checkpoints`, `repetitions` (the unique
 `t` with `β(s, t − 1) < steps ⩽ β(s, t)`), `forward_steps` (the minimal count
 `p(steps, checkpoints)` of extra unrecorded forward steps), `writes` (the
@@ -283,13 +286,15 @@ end
     checkpoint_schedule(plan::CheckpointingPlan)
     checkpoint_schedule(steps, checkpoints)
 
-Return the `Vector{CheckpointAction}` realizing the Griewank–Walther optimal
-binomial checkpointing schedule for `plan` (or for `steps` forward steps and
-`checkpoints` storage slots). The schedule reverses every step from `steps − 1`
-down to `0` in strictly descending order while using at most `checkpoints`
-simultaneously occupied slots and matching `plan.forward_steps`, `plan.writes`
-and `plan.reads` exactly. Materializing the schedule allocates a vector of
-length `1` for `steps == 1` and `3 * steps + writes − 2` for `steps ⩾ 2`.
+Return the `Vector{CheckpointAction}` realizing the optimal binomial
+checkpointing schedule for `plan` (or for `steps` forward steps and
+`checkpoints` storage slots), using the Revolve split rule of
+[Griewank and Walther (2000)](@cite:Griewank2000), p. 34. The schedule reverses
+every step from `steps − 1` down to `0` in strictly descending order while
+using at most `checkpoints` simultaneously occupied slots and matching
+`plan.forward_steps`, `plan.writes` and `plan.reads` exactly. Materializing the
+schedule allocates a vector of length `1` for `steps == 1` and
+`3 * steps + writes − 2` for `steps ⩾ 2`.
 
 ```jldoctest
 using WaterWaveBase

@@ -112,9 +112,10 @@ julia> is_supported_mesh_format(:ply), is_supported_mesh_format(:stl)
 
 This named tuple defines the VTK XML unstructured grid (`.vtu`) layout for
 adaptive, finite-volume, finite-element, discontinuous-Galerkin and
-boundary-element meshes. The `cell_types` table maps each supported cell name
-to its integer VTK cell type code, including arbitrary-order Lagrange elements.
-The vertical axis points upwards.
+boundary-element meshes, built on VTK's unstructured-grid data model in
+[Schroeder et al. (2000)](@cite:Schroeder2000), p. 25. The `cell_types` table
+maps each supported cell name to its integer VTK cell type code, including
+arbitrary-order Lagrange elements. The vertical axis points upwards.
 
 ```jldoctest
 julia> using WaterWaveBase
@@ -215,7 +216,9 @@ julia> is_supported_vtu_cell(:triangle), is_supported_vtu_cell(:polygon)
 """
     vtu_cell_code(cell::Symbol)
 
-Return the integer VTK cell type code for `cell` in [`VTU_SCHEMA`](@ref).
+Return the integer VTK cell type code for `cell` in [`VTU_SCHEMA`](@ref),
+following VTK's unstructured-grid cell convention in
+[Schroeder et al. (2000)](@cite:Schroeder2000), p. 25.
 Throw an `ArgumentError` listing the supported names when `cell` is unknown.
 
 ```jldoctest

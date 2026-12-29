@@ -26,9 +26,11 @@ residual(problem, state; kwargs...) = throw(NotImplementedError(:residual, typeo
 
 Return the directional Fréchet derivative `J(u) v = d/dε F(u + ε v)` evaluated
 at `ε = 0` for [`residual`](@ref) at `state` along `tangent`, without forming a
-matrix or mutating `state` or `tangent`. When `tangent` carries the same units
-as `state`, the result carries the same units as `residual`. Passing an
-unsupported keyword argument falls back to [`NotImplementedError`](@ref).
+matrix or mutating `state` or `tangent`. For equivariant problems the
+linearisation obeys Goldstone equivariance `J(u) T u = T F(u)`, see
+[Beyn et al. (2014)](@cite:Beyn2014a), pp. 114–115. When `tangent` carries the
+same units as `state`, the result carries the same units as `residual`. Passing
+an unsupported keyword argument falls back to [`NotImplementedError`](@ref).
 
 ```jldoctest
 using WaterWaveBase
@@ -50,8 +52,9 @@ Return the adjoint Jacobian action `J(u)* w` at `state` applied to `cotangent`,
 without forming a matrix or mutating its inputs. The adjoint is defined with
 respect to the solver's declared inner product `⟨·, ·⟩` by the pairing identity
 `⟨jacobian_action(problem, state, v), w⟩ = ⟨v, adjoint_action(problem, state, w)⟩`
-for every tangent `v` and cotangent `w`. Passing an unsupported keyword
-argument falls back to [`NotImplementedError`](@ref).
+for every tangent `v` and cotangent `w`, supporting reverse-mode sensitivity
+propagation as in [Griewank (2003)](@cite:Griewank2003), pp. 350–359. Passing
+an unsupported keyword argument falls back to [`NotImplementedError`](@ref).
 
 ```jldoctest
 using WaterWaveBase
@@ -74,7 +77,9 @@ adjoint_action(problem, state, cotangent; kwargs...) =
 
 Return the Taylor coefficients `(F₀, F₁, …, F_p)` of [`residual`](@ref) along
 a straight ray `u + ε v` up to `order = p ⩾ 0`, or along a truncated power
-series `U(ε) = U₀ + ε U₁ + ⋯ + ε^p U_p` given as `series = (U₀, …, U_p)`.
+series `U(ε) = U₀ + ε U₁ + ⋯ + ε^p U_p` given as `series = (U₀, …, U_p)`, as
+used in asymptotic numerical path following, see
+[Najah et al. (1998)](@cite:Najah1998), pp. 31–33.
 Along a ray the `k`-th coefficient satisfies `F_k = (1/k!) D^k F(u)[v, …, v]`,
 so `F₀ = residual(problem, u)`, `F₁ = jacobian_action(problem, u, v)` and
 `D^k F(u)[v, …, v] = k! F_k`. Passing an unsupported keyword argument falls back

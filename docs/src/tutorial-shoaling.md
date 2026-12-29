@@ -7,7 +7,7 @@ Invert a buoy period into wavelengths and packet speeds across changing depth, r
 
 A coastal buoy in 200 m of seawater records a 12 s swell travelling shoreward across 40 m, 15 m and 2 m depths. Before running a solver or forecasting arrival times, you need the exact wavelength, crest speed and packet speed at every depth, plus a safe way to carry both ocean swells and centimetre laboratory ripples into dimensionless units.
 
-In deep water at `T = 12 s` (`ω = 2π / 12 ≈ 0.5236 rad/s`), linear theory predicts `λ_∞ = g T² / (2π) ≈ 224.8 m`, crest speed `c_∞ = g T / (2π) ≈ 18.73 m/s` and packet speed `c_{g,∞} = c_∞ / 2 ≈ 9.37 m/s`. Intuition suggests that both crest speed and packet speed decrease steadily as the water gets shallower; we will test that assumption right away. All five steps below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_shoaling.jl`).
+In deep water at `T = 12 s` (`ω = 2π / 12 ≈ 0.5236 rad/s`), linear water-wave theory (going back to Laplace, Poisson and Airy, see [Craik2004](@cite), pp. 3, 6 and 19, and [Whitham1974](@cite), pp. 403–405) predicts `λ_∞ = g T² / (2π) ≈ 224.8 m`, crest speed `c_∞ = g T / (2π) ≈ 18.73 m/s` and packet speed `c_{g,∞} = c_∞ / 2 ≈ 9.37 m/s`, using the deep-water criterion `kd ⩾ π` of [Dean1991](@cite), p. 64. Intuition suggests that both crest speed and packet speed decrease steadily as the water gets shallower; we will test that assumption right away. All five steps below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_shoaling.jl`).
 
 ## Step 1: Invert the deep-water buoy record
 
@@ -17,7 +17,7 @@ Construct a spherical [`CoastalGridDomain`](@ref) to carry the coastal metadata 
 
 ## Step 2: Watch the packet speed rise before it falls
 
-Hold the angular frequency fixed and sweep the depth from `200 m` down to `2 m`. Although the wavelength and crest speed decrease monotonically as the swell feels the bottom, the packet speed rises by nearly 20 per cent at `d = 40 m` (`11.205 m/s` versus `9.367 m/s` offshore) before slowing in shallow water, explaining why linear shoaling initially lowers wave height on the outer shelf. At `d = 15 m`, the naive shallow-water estimate `T √(g d)` overpredicts the wavelength by 7.5 per cent. See [bounds](@manual) for the exact behaviour of `c_g / c`.
+Hold the angular frequency fixed and sweep the depth from `200 m` down to `2 m`. Although the wavelength and crest speed decrease monotonically as the swell feels the bottom, the packet speed rises by nearly 20 per cent at `d = 40 m` (`11.205 m/s` versus `9.367 m/s` offshore) before slowing in shallow water, following the exact finite-depth group-velocity relation of [Lannes2013](@cite), pp. 15 and 22, and explaining why linear shoaling initially lowers wave height on the outer shelf. At `d = 15 m`, the naive shallow-water estimate `T √(g d)` overpredicts the wavelength by 7.5 per cent. See [bounds](@manual) for the exact behaviour of `c_g / c`.
 
 [tut_shoaling-2](@example)
 
@@ -25,13 +25,13 @@ Hold the angular frequency fixed and sweep the depth from `200 m` down to `2 m`.
 
 ## Step 3: Break one assumption with a capillary ripple
 
-Switch to a `1 cm` fresh-water laboratory ripple (`d = 5 cm`, `surface_tension = water_surface_tension()`). Calling [`linear_dispersion`](@ref) with surface tension and no `density` throws an `ArgumentError` on purpose so SI units cannot silently mix with unit density. Passing `density = 1.0` alongside SI `σ = 0.0728 N/m` inflates `σ / ρ` by a factor of 1000 and multiplies the angular frequency by `27.3×`. See [minima](@manual) for gravity–capillary dispersion.
+Switch to a `1 cm` fresh-water laboratory ripple (`d = 5 cm`, `surface_tension = water_surface_tension()`), where capillary restoring forces enter through `σ k³ / ρ` as first studied by Thomson in 1871 (see [Craik2005](@cite), p. 36, and [Whitham1974](@cite), p. 403, Eq. (12.1)). Calling [`linear_dispersion`](@ref) with surface tension and no `density` throws an `ArgumentError` on purpose so SI units cannot silently mix with unit density. Passing `density = 1.0` alongside SI `σ = 0.0728 N/m` inflates `σ / ρ` by a factor of 1000 and multiplies the angular frequency by `27.3×`. See [minima](@manual) for gravity–capillary dispersion.
 
 [tut_shoaling-3](@example)
 
 ## Step 4: Rescale cleanly to dimensionless solver units
 
-Choose depth scale `L₀ = d`, speed scale `U₀ = √(g d)` and inverse Bond number `B = σ / (ρ U₀² L₀)`, then build a nondimensional [`PeriodicBoxDomain`](@ref) with `g' = 1` and `ρ' = 1`. Multiplying the dimensionless group speed by `U₀` reproduces the SI group speed to machine precision. See [scales](@manual) and [input-scale](@manual).
+Choose depth scale `L₀ = d`, speed scale `U₀ = √(g d)` and inverse Bond number `B = σ / (ρ U₀² L₀)` (compare the two-scale nondimensionalisation of [Lannes2013](@cite), p. 13, Eq. (1.17)), then build a nondimensional [`PeriodicBoxDomain`](@ref) with `g' = 1` and `ρ' = 1`. Multiplying the dimensionless group speed by `U₀` reproduces the SI group speed to machine precision. See [scales](@manual) and [input-scale](@manual).
 
 [tut_shoaling-4](@example)
 

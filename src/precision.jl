@@ -149,7 +149,8 @@ end
 Return the unit roundoff `u(T) = eps(one(T)) / 2` in floating-point type `T`
 (or the type of `x`). In IEEE binary arithmetic with `p` significand bits,
 `u(T) = 2^(−p)` bounds the relative error of rounding any real number in range
-to the nearest element of `T`.
+to the nearest element of `T`, see [Higham (2002)](@cite:Higham2002),
+pp. 37–38, Theorem 2.2.
 
 ```jldoctest
 using WaterWaveBase
@@ -177,7 +178,11 @@ unit_roundoff(x::AbstractFloat) = unit_roundoff(typeof(x))
 Return the floating-point type used for time clocks, global energy or volume
 sums and gauge accumulations when wave fields run in type `T` (or `eltype(x)`).
 The result never narrows below `min_type`: it returns `min_type` whenever
-`unit_roundoff(T) > unit_roundoff(min_type)`, and `T` otherwise.
+`unit_roundoff(T) > unit_roundoff(min_type)`, and `T` otherwise. Extended
+accumulation suppresses summation rounding error across large grids and matches
+reduced-precision shallow-water mitigation strategies, see
+[Higham (2002)](@cite:Higham2002), pp. 63–64, Lemma 3.1, and
+[Klöwer et al. (2020)](@cite:Klower2020), pp. 1 and 12–15.
 
 ```jldoctest
 using WaterWaveBase
@@ -228,7 +233,8 @@ end
 Return the normwise relative forward-error bound
 `2 ε κ / (1 − ε κ)` for a linear or covariance system of condition number
 `κ = condition_number ⩾ 1` solved in floating-point type `T` with relative
-backward error `ε = backward_factor * unit_roundoff(T)`. When `ε κ ⩾ 1` (or
+backward error `ε = backward_factor * unit_roundoff(T)`, see
+[Higham (2002)](@cite:Higham2002), pp. 120–121, Theorem 7.2. When `ε κ ⩾ 1` (or
 `κ = Inf`), return `Inf`. Set `backward_factor ⩾ 1` to include a dimension- or
 algorithm-dependent backward-error multiplier.
 
@@ -249,8 +255,9 @@ round(conditioning_error_bound(Float32, 100); sigdigits = 4), isinf(conditioning
 
 Return the smallest positive integer number of binary significand bits `p`
 whose unit roundoff `u = 2^(−p)` satisfies the normwise forward-error bound
-`2 ε κ / (1 − ε κ) ⩽ τ`, where `ε = backward_factor * u`, `κ = condition_number ⩾ 1`
-and `τ = target_accuracy ∈ (0, 1)`. Equivalently,
+`2 ε κ / (1 − ε κ) ⩽ τ` of [Higham (2002)](@cite:Higham2002), pp. 120–121,
+Theorem 7.2, where `ε = backward_factor * u`, `κ = condition_number ⩾ 1` and
+`τ = target_accuracy ∈ (0, 1)`. Equivalently,
 `p = max(1, ceil(Int, log2((2 + τ) * backward_factor * κ / τ)))`.
 
 ```jldoctest
@@ -463,8 +470,10 @@ bound relative Hamiltonian drift `|ℋ(t) − ℋ(0)| / ℋ_ref`,
 `spectral_tail_warn` and `spectral_tail_escalate` bound the high-wavenumber
 energy share from [`spectral_tail_ratio`](@ref), and `target_accuracy` bounds
 the normwise forward error from [`conditioning_error_bound`](@ref) (warning
-above `warning_fraction * target_accuracy`). Time clocks and global sums use at
-least `accumulator_min`.
+above `warning_fraction * target_accuracy`, following
+[Higham (2002)](@cite:Higham2002), pp. 120–121). Time clocks and global sums
+use at least `accumulator_min`, following [Higham (2002)](@cite:Higham2002),
+pp. 63–64, and [Klöwer et al. (2020)](@cite:Klower2020), pp. 1 and 12–15.
 
 ```jldoctest
 using WaterWaveBase

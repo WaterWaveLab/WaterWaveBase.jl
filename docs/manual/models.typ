@@ -37,7 +37,7 @@ Higher parts run faster. The depth that starts at $ξ$ stands at $x=ξ+c(ξ)t$ w
 
 #model("kdv")
 
-*Why this equation.* Two effects change the speed $c_0=sqrt(g d)$ of a long low wave. By @simple an elevation $η$ without dispersion runs at $3sqrt(g(d+η))-2sqrt(g d)=c_0(1+3η\/(2d))+O(η^2)$. By @dispersion an infinitely low wave has $ω=c_0 k(1-(k d)^2\/6)+O(k^5)$. For $exp(i(k x-ω t))$ the second correction is the term $c_0 d^2 η_(x x x)\/6$ in the equation. When both corrections are small and of the same size their products are smaller still, and the two terms can be added. This is the argument of #cite(<Whitham1974>,supplement:[pp. 462–463]).
+*Why this equation.* Two effects change the speed $c_0=sqrt(g d)$ of a long low wave. By @simple an elevation $η$ without dispersion runs at $3sqrt(g(d+η))-2sqrt(g d)=c_0(1+3η\/(2d))+O(η^2)$. By @dispersion an infinitely low wave has $ω=c_0 k(1-(k d)^2\/6)+O(k^5)$. For $exp(i(k x-ω t))$ the second correction is the term $c_0 d^2 η_(x x x)\/6$ in the equation. When both corrections are small and of the same size their products are smaller still, and the two terms can be added. This is the argument of #cite(<Whitham1974>,supplement:[pp. 462–463]), recovering the unidirectional long-wave equation of #cite(<Boussinesq1877>,supplement:[p. 360]) and #cite(<Korteweg1895>,supplement:[pp. 428–429, Eqs. (12)–(17)]).
 
 *The usual form.* With $x-c_0 t=d X$, $t=(6d\/c_0) τ$ and $η=(2d\/3) v$ the equation reads
 $ v_τ+6v v_X+v_(X X X)=0. $
@@ -70,7 +70,7 @@ The crest, where $η'=0$ and $η=a$, gives $c^2=g(d+a)$. Then $η'^2=4κ^2 η^2(
 
 #model("improved-serre")
 
-*What is added.* In a long wave the second shallow water equation nearly holds, so $r=u_t+u u_x+g η_x$ is small. #cite(<Clamond2015c>,supplement:[p. 249, Eqs. (26)–(29)]) add $β H^3 r_x\/12$ to the Lagrangian. Integration by parts in $x$ makes this $-β H^2 H_x (u_t+u u_x+g H_x)\/4$. The term with $u_t$ is $-β(H^3)_x u_t\/12$. Integrate it by parts in $x$ and in $t$ and use $H_t=-(H u)_x$. It becomes $-β(H^3)_t u_x\/12=β H^2 (H u)_x u_x\/4=β(H^3 u_x^2+H^2 H_x u u_x)\/4$. The terms in $u u_x$ cancel and $β(H^3 u_x^2-g H^2 H_x^2)\/4$ remains. Put $γ=1\/3+β\/2$. The momentum equation of the family is
+*What is added.* In a long wave the second shallow water equation nearly holds, so $r=u_t+u u_x+g η_x$ is small. The variational modification of #cite(<Clamond2015c>,supplement:[p. 249, Eqs. (26)–(29)]) adds $β H^3 r_x\/12$ to the Lagrangian. Integration by parts in $x$ makes this $-β H^2 H_x (u_t+u u_x+g H_x)\/4$. The term with $u_t$ is $-β(H^3)_x u_t\/12$. Integrate it by parts in $x$ and in $t$ and use $H_t=-(H u)_x$. It becomes $-β(H^3)_t u_x\/12=β H^2 (H u)_x u_x\/4=β(H^3 u_x^2+H^2 H_x u u_x)\/4$. The terms in $u u_x$ cancel and $β(H^3 u_x^2-g H^2 H_x^2)\/4$ remains. Put $γ=1\/3+β\/2$. The momentum equation of the family is
 $ u_t+u u_x+g η_x=γ/H (H^3 A)_x+(β g)/2 (H(H H_x)_x)_x. $ <family>
 The choice $β=0$ gives back Serre, Green and Naghdi. For small waves $η_t=-d u_x$ and $u_t+g η_x=γ d^2 u_(x x t)+β g d^2 η_(x x x)\/2$, hence
 $ c^2/(g d)=(1+β(k d)^2\/2)/(1+γ(k d)^2)=1-(k d)^2/3+γ/3 (k d)^4+O((k d)^6). $
@@ -116,7 +116,7 @@ and the point $ξ$ of the surface lies at $x=integral (1+C η) dif ξ$, see #cit
 
 *What the crest does to a column.* The speed $sqrt(g(d+a))$ stays within one per cent of the Euler value up to half the depth, but the wave of Serre, Green and Naghdi is too wide and the improved one less so. The last column shows what they leave out. They move a column of water in one piece, while under the Euler crest with $a=d\/2$ the water at the surface runs #number("crestShear") times as fast as at the bed.
 
-*Where real crests end.* The highest solitary wave has $a=0.833 d$ and a crest with an angle of 120°, see #cite(<Williams1981>,supplement:[pp. 139–140]). The models do not know this limit. The equations of Korteweg and de Vries and of Serre, Green and Naghdi have a solitary wave for every height $a>0$, and the improved ones for every $a<(sqrt(6)-1)d ≈ 1.449 d$. A solver that runs on smoothly does not prove that such a wave exists, so compare the highest crest with the depth.
+*Where real crests end.* The highest solitary wave has $a=0.833 d$ and a crest with an angle of 120° (first deduced by Stokes in 1880, see #cite(<Craik2005>,supplement:[p. 37])), see #cite(<Williams1981>,supplement:[pp. 139–140]). The models do not know this limit. The equations of Korteweg and de Vries and of Serre, Green and Naghdi have a solitary wave for every height $a>0$, and the improved ones for every $a<(sqrt(6)-1)d ≈ 1.449 d$. A solver that runs on smoothly does not prove that such a wave exists, so compare the highest crest with the depth.
 
 == How is the solitary crest found? <crest-search>
 
@@ -124,7 +124,7 @@ To compare waves of the same height one must find the speed as well as the profi
 $ L_c η=c^2 C η-η, quad N(η)=η C η+1/2 C(η^2), quad L_c η=N(η). $
 The mean multiplier of $C$ is one by continuity. The others are $k coth k ⩾ 1$ since $tanh k ⩽ k$. Thus $L_c$ is invertible mode by mode. A direct iteration $L_c^(-1)N$ amplifies small errors of scale. An exact solution multiplied by $λ$ returns multiplied by $λ^2$. Use instead
 $ S=(⟨η,L_c η⟩)/(⟨η,N(η)⟩), quad η_"new"=S^2 L_c^(-1)N(η). $ <iteration>
-The quotient scales as $1\/λ$ and equals one on a nonzero solution with a nonzero denominator. The factor therefore corrects a pure error of scale in one step. This is the iteration that Petviashvili proposed in 1976, applied directly to @strip. In #cite(<Clamond2013>,supplement:[p. 36, Eqs. (2.6) and (3.2)]) both sides first undergo $C^(-1)$. That leaves the fixed equation unchanged but generally changes $S$. Neither argument proves convergence of the shape.
+The quotient scales as $1\/λ$ and equals one on a nonzero solution with a nonzero denominator. The factor therefore corrects a pure error of scale in one step. This is the stabilizing-factor iteration that Petviashvili proposed in 1976, analysed in #cite(<Pelinovsky2004>,supplement:[p. 1111, Eqs. (1.8)–(1.9)]), applied directly to @strip. In #cite(<Clamond2013>,supplement:[p. 36, Eqs. (2.6) and (3.2)]) both sides first undergo $C^(-1)$. That leaves the fixed equation unchanged but generally changes $S$. Neither argument proves convergence of the shape.
 
 *How are the cosines normalised?* Take $l=25\/sqrt(3a)$ and $n=700$ intervals on $[0,l]$, with $ξ_j=j l\/n$, $k_m=m π\/l$ and endpoint weights $w_0=w_n=1\/2$, all others one. Use $⟨f,v⟩=sum_(j=0)^n w_j f_j v_j$ and
 $ b_m=(2w_m)/n sum_(j=0)^n w_j η_j cos(k_m ξ_j), quad η_j=sum_(m=0)^n b_m cos(k_m ξ_j). $

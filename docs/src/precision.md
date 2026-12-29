@@ -15,7 +15,7 @@ For a linear or covariance system `A x = b` of condition number `κ ⩾ 1` solve
 
 ## Watch the high-wavenumber spectral tail
 
-Call [`spectral_tail_ratio`](@ref) with wavenumber magnitudes `k` and modal energies `variance` (excluding the mean mode `k = 0`, matching [`check_regime`](@ref)) to compute the share of energy in the upper band `k ⩾ (1 − θ) k_max` (default `θ = 1/3`). For an analytic periodic wave whose modal energies decay as `C exp(−2 α k)`, the exact tail share equals `(q^(m − 1) − q^K) / (1 − q^K) ⩽ exp(−2 α (m − 1) Δk)` (strictly smaller whenever `m ⩾ 2`) with `q = exp(−2 α Δk)` and `m = ceil((1 − θ) K)`, whereas `Float32` hits an arithmetic noise plateau of order `u² ≈ 3.6 × 10⁻¹⁵`. See [spectral-tail](@manual).
+Call [`spectral_tail_ratio`](@ref) with wavenumber magnitudes `k` and modal energies `variance` (excluding the mean mode `k = 0`, matching [`check_regime`](@ref)) to compute the share of energy in the upper band `k ⩾ (1 − θ) k_max` (default `θ = 1/3`). For an analytic periodic wave whose modal energies decay as `C exp(−2 α k)`, the exact tail share equals `(q^(m − 1) − q^K) / (1 − q^K) ⩽ exp(−2 α (m − 1) Δk)` (strictly smaller whenever `m ⩾ 2`) with `q = exp(−2 α Δk)` and `m = ceil((1 − θ) K)`, whereas `Float32` hits an arithmetic noise plateau of order `u² ≈ 3.6 × 10⁻¹⁵` governed by the rounding model of [Higham2002](@cite), pp. 37–38. See [spectral-tail](@manual).
 
 [Left: Higham normwise forward-error bound against condition number for Float16, Float32, Float64 and Double64. Right: measured Fourier modal energies of a periodic analytic wave in Float32 and Float64 against exact exponential decay, showing the Float32 roundoff floor and shaded upper-third tail band.](@drawing:precision)
 

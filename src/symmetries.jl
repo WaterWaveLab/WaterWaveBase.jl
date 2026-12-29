@@ -14,7 +14,10 @@ Subtypes fall into [`ContinuousSymmetry`](@ref) (Lie groups with one or more
 real parameters) and [`DiscreteSymmetry`](@ref) (finite transformations such
 as reflections and time reversal). Query a solver with [`symmetries`](@ref),
 apply an element with [`apply_symmetry`](@ref), and request the infinitesimal
-generator of a continuous symmetry with [`symmetry_generator`](@ref).
+generator of a continuous symmetry with [`symmetry_generator`](@ref); for
+equivariant continuation and symmetry slicing see
+[Beyn et al. (2014)](@cite:Beyn2014a), pp. 94, 106–107 and 114–115, and
+[Budanur et al. (2015)](@cite:Budanur2015).
 
 ```jldoctest
 using WaterWaveBase
@@ -67,9 +70,10 @@ abstract type DiscreteSymmetry <: AbstractSymmetry end
 
 Describe one-dimensional horizontal translation along coordinate `axis` (`1`
 for `x` or `2` for `y`). For a shift `s` in the domain's length unit (metres
-in SI units), the group action shifts a profile in the positive direction:
-`(g(s) u)(x) = u(x − s)`. Its infinitesimal generator is `T(u) = −∂u/∂x`
-(or `−∂u/∂y` when `axis = 2`).
+in SI units), the group action follows the moving-frame sign of
+[Beyn et al. (2014)](@cite:Beyn2014a), p. 94, Eq. (19) and p. 106, Eq. (53),
+shifting a profile in the positive direction: `(g(s) u)(x) = u(x − s)`. Its
+infinitesimal generator is `T(u) = −∂u/∂x` (or `−∂u/∂y` when `axis = 2`).
 
 ```jldoctest
 using WaterWaveBase
@@ -90,9 +94,10 @@ end
 
 Describe two-dimensional horizontal translation in the `(x, y)` plane. For a
 pair of shifts `(s_x, s_y)` in the domain's length unit (metres in SI units),
-the group action moves a profile in the positive direction:
-`(g(s_x, s_y) u)(x, y) = u(x − s_x, y − s_y)`. Its infinitesimal generator is
-the pair `(−∂u/∂x, −∂u/∂y)`.
+the group action follows the moving-frame sign of
+[Beyn et al. (2014)](@cite:Beyn2014a), p. 94, Eq. (19), moving a profile in the
+positive direction: `(g(s_x, s_y) u)(x, y) = u(x − s_x, y − s_y)`. Its
+infinitesimal generator is the pair `(−∂u/∂x, −∂u/∂y)`.
 
 ```jldoctest
 using WaterWaveBase
@@ -108,8 +113,11 @@ struct Translation2D <: ContinuousSymmetry end
     PhaseRotation()
 
 Describe global `U(1)` phase rotation of a complex wave envelope or complex
-amplitude. For an angle `θ` in radians, the group action multiplies the
-complex field by `exp(i θ)`, so its infinitesimal generator is `T(A) = i A`.
+amplitude (as in the nonlinear Schrödinger envelope equations of
+[Zakharov (1968)](@cite:Zakharov1968), p. 192, and
+[Hasimoto and Ono (1972)](@cite:Hasimoto1972), p. 807). For an angle `θ` in
+radians, the group action multiplies the complex field by `exp(i θ)`, so its
+infinitesimal generator is `T(A) = i A`.
 
 ```jldoctest
 using WaterWaveBase
@@ -343,8 +351,11 @@ end
 Return the infinitesimal generator `T(u) = d/ds [g(s) u]` evaluated at `s = 0`
 for a continuous symmetry acting on `state`. For a one-parameter symmetry
 return a tangent state in the same layout as `state`; for
-[`Translation2D`](@ref) return the pair `(T_x(u), T_y(u))`. Passing a discrete
-symmetry throws an `ArgumentError`.
+[`Translation2D`](@ref) return the pair `(T_x(u), T_y(u))`. Continuation and
+slicing methods use `T(u)` to impose transverse phase conditions, see
+[Budanur et al. (2015)](@cite:Budanur2015) and
+[Beyn et al. (2014)](@cite:Beyn2014a), pp. 106–107 and 114–115. Passing a
+discrete symmetry throws an `ArgumentError`.
 
 ```jldoctest
 using WaterWaveBase

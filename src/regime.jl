@@ -10,24 +10,32 @@ wavenumber magnitude `k ⩾ 0` in rad/m and the still-water depth in metres, or
 
 The field `regime` is `:shallow` for `kd ⩽ π/10`, when the wave is at least
 twenty depths long, `:deep` for `kd ⩾ π`, when it is at most two depths long,
-and `:intermediate` between them. The numbers behind it are `kd`, the depth in
-wavelengths `depth_ratio = d/λ` and `tanh_kd`.
+and `:intermediate` between them, following
+[Dean and Dalrymple (1991)](@cite:Dean1991), p. 64. The numbers behind it are
+`kd`, the depth in wavelengths `depth_ratio = d/λ` and `tanh_kd`.
 
 The field `speed_errors` holds the relative error `c_model/c − 1` for a small
 wave without surface tension, positive in a model whose crests run too fast.
-Its entries are `hydrostatic` for the shallow water equations,
-`korteweg_de_vries`, `serre` for the equations of Serre, Green and Naghdi,
-`improved_serre` for the same equations with the coefficient 2/15 that
-improves their short waves, and `deep` for `c = √(g/k)`. With `Float64` inputs,
-rounding can hide errors below about `1e-15`. Use `BigFloat` inputs to resolve
-smaller differences.
+Its entries are `hydrostatic` for the shallow water equations (see
+[Whitham (1974)](@cite:Whitham1974), pp. 456–459), `korteweg_de_vries` (see
+[Boussinesq (1877)](@cite:Boussinesq1877), p. 360, and
+[Korteweg and de Vries (1895)](@cite:Korteweg1895), p. 428), `serre` for the
+equations of Serre, Green and Naghdi (see [Serre (1953)](@cite:Serre1953a),
+p. 860, [Su and Gardner (1969)](@cite:Su1969), p. 536, and
+[Green and Naghdi (1976)](@cite:Green1976), p. 244), `improved_serre` for the
+same equations with the coefficient 2/15 that improves their short waves (see
+[Clamond et al. (2017)](@cite:Clamond2015c), pp. 249–251), and `deep` for
+`c = √(g/k)`. With `Float64` inputs, rounding can hide errors below about
+`1e-15`. Use `BigFloat` inputs to resolve smaller differences.
 
 An `amplitude` in metres, half the height from trough to crest of a sine, adds
 the `steepness = k a`, the `nonlinearity = a/d` and the `ursell = a/(k²d³)`
-number. Without it these three are `nothing`. At finite depth a positive
-amplitude gives an infinite Ursell number at `k = 0`. The function returns
-zero for this number if the amplitude is zero or the depth is infinite.
-Water of infinite depth is deep for every wave, `k = 0` included.
+number (see [Ursell (1953)](@cite:Ursell1953), pp. 685–687, and
+[Dean and Dalrymple (1991)](@cite:Dean1991), pp. 303–304). Without it these
+three are `nothing`. At finite depth a positive amplitude gives an infinite
+Ursell number at `k = 0`. The function returns zero for this number if the
+amplitude is zero or the depth is infinite. Water of infinite depth is deep
+for every wave, `k = 0` included.
 
 ```jldoctest
 julia> using WaterWaveBase
@@ -131,10 +139,13 @@ returns the relative error of the speed for a value of `kd`. The mean level at
 
 If more than a tenth of the variance runs at a speed wrong by more than ten per
 cent, the function throws a [`RegimeValidityError`](@ref). If more than a tenth
-is wrong by more than 2.5 per cent, it warns. With `regime_check = :warn` it
-never refuses a valid sea (invalid inputs or a callback returning `NaN` still
-raise an error) and with `:off` it is silent. The answer holds the choice and
-both shares, so that a solver can keep them with its results.
+is wrong by more than 2.5 per cent, it warns. This catches high-frequency tails
+in broadband wind seas such as the Pierson–Moskowitz spectrum, see
+[Holthuijsen (2007)](@cite:Holthuijsen2007), p. 158, Eq. (6.3.13). With
+`regime_check = :warn` it never refuses a valid sea (invalid inputs or a
+callback returning `NaN` still raise an error) and with `:off` it is silent.
+The answer holds the choice and both shares, so that a solver can keep them
+with its results.
 
 ```jldoctest
 julia> using WaterWaveBase
@@ -367,7 +378,9 @@ as a wave of the open ocean in equations for shallow water. The function
 [`check_regime`](@ref) throws it before the first step of a solver. A solver
 with a rule of its own names the ratio at fault with its value and its limit,
 the error that the wave would suffer and a model that fits. The numbers come
-from [`wave_regime`](@ref).
+from [`wave_regime`](@ref), following the depth criteria of
+[Dean and Dalrymple (1991)](@cite:Dean1991), p. 64, and spectral-tail checks
+such as [Holthuijsen (2007)](@cite:Holthuijsen2007), p. 158.
 
 ```jldoctest
 julia> using WaterWaveBase

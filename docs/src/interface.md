@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Public names for solvers
 
-Define a problem, advance its state and identify the data needed to exchange it with another solver.
+Define a problem, advance its state and identify the data needed to exchange it with another solver. Regime checks and unstructured-grid interchange follow [Holthuijsen2007](@cite) and [Schroeder2000](@cite).
 
 ## Problems and results
 

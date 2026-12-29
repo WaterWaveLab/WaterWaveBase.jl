@@ -130,8 +130,10 @@ struct ParametricSurface <: SurfaceRepresentation end
     EnvelopeSurface()
 
 Return the description of a complex amplitude that varies along a wave
-train. The solver specifies the carrier wave and how to recover elevation
-from the amplitude and phase.
+train, as in the nonlinear Schrödinger envelope equations of
+[Zakharov (1968)](@cite:Zakharov1968), p. 192, and
+[Hasimoto and Ono (1972)](@cite:Hasimoto1972), p. 807. The solver specifies
+the carrier wave and how to recover elevation from the amplitude and phase.
 
 ```jldoctest
 using WaterWaveBase
@@ -450,7 +452,11 @@ end
 
 Return an error for a crest with more than one height at a horizontal
 position. A solver should throw it from `surface_elevation` and provide
-`surface_nodes` for the whole curve or sheet.
+`surface_nodes` for the whole curve or sheet. Smooth non-overturning gravity
+waves end at Stokes's 120° crest corner (see [Craik (2005)](@cite:Craik2005),
+p. 37, and [Williams (1981)](@cite:Williams1981), pp. 139–140), while pure
+capillary waves overhang above `H_w = 2λ/π` (see
+[Crapper (1957)](@cite:Crapper1957), pp. 537–539).
 
 ```jldoctest
 using WaterWaveBase

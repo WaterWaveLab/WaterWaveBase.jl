@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Public names for fields
 
-Read surface geometry and fluid velocity, then compute volume, energy and momentum.
+Read surface geometry and fluid velocity, then compute volume, energy and momentum. The surface-potential, Dirichlet–Neumann and Hamiltonian conventions follow [Zakharov1968](@cite), [Craig1993](@cite) and [Lannes2013](@cite).
 
 ## Representation
 

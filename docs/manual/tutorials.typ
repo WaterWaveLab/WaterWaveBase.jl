@@ -6,21 +6,21 @@ The four tutorials in this chapter walk through complete scientific and computat
 
 == Tutorial 1: Shoaling a swell from ocean to beach <tutorial-shoaling>
 
-A coastal buoy in $200$ m of seawater records a $12$ s swell travelling shoreward across $40$ m, $15$ m and $2$ m depths. In deep water, linear theory predicts $λ_∞ = g T^2\/(2 π) approx 224.8$ m, $c_∞ approx 18.73$ m\/s and $c_(g,∞) = c_∞\/2 approx 9.37$ m\/s (@linear and @bracket). Step 1 builds a spherical #name("CoastalGridDomain") and inverts the buoy record.
+A coastal buoy in $200$ m of seawater records a $12$ s swell travelling shoreward across $40$ m, $15$ m and $2$ m depths. In deep water ($k d ⩾ π$, see #cite(<Dean1991>,supplement:[p. 64])), linear water-wave theory (going back to Laplace, Poisson and Airy, see #cite(<Craik2004>,supplement:[pp. 3, 6, 19]) and #cite(<Whitham1974>,supplement:[pp. 403–405])) predicts $λ_∞ = g T^2\/(2 π) approx 224.8$ m, $c_∞ approx 18.73$ m\/s and $c_(g,∞) = c_∞\/2 approx 9.37$ m\/s (@linear and @bracket). Step 1 builds a spherical #name("CoastalGridDomain") and inverts the buoy record.
 
 #example("tut_shoaling-1")
 
-Step 2 sweeps fixed frequency shoreward. Although the crest speed falls monotonically, the packet speed rises by nearly twenty per cent at $40$ m depth before slowing in shallow water (@bounds), while the naive shallow estimate $T sqrt(g d)$ misses the $15$ m wavelength by $7.5$ per cent.
+Step 2 sweeps fixed frequency shoreward. Although the crest speed falls monotonically, the packet speed rises by nearly twenty per cent at $40$ m depth before slowing in shallow water (@bounds and #cite(<Lannes2013>,supplement:[pp. 15, 22])), while the naive shallow estimate $T sqrt(g d)$ misses the $15$ m wavelength by $7.5$ per cent.
 
 #example("tut_shoaling-2")
 
 #drawing("tut_shoaling",placement:none,width:98%,caption:[Left: crest speed $c$, packet speed $c_g$ and shallow-water speed $sqrt(g d)$ of a $12$ s swell shoaling from $250$ m to $1$ m depth, showing the intermediate-water group-speed peak near $40$ m. Right: relative wavelength errors of shallow-water and deep-water approximations across the shelf, with the shaded $plus.minus 5$ per cent accuracy band.]) <fig-tut_shoaling>
 
-Step 3 tests a $1$ cm laboratory ripple on $5$ cm of fresh water (@minima). Omitting `density` with nonzero `surface_tension` triggers `ArgumentError`, while mistakenly passing `density = 1.0` with SI surface tension inflates $σ\/ρ$ by $1000$ and multiplies $ω$ by $27.3$.
+Step 3 tests a $1$ cm laboratory ripple on $5$ cm of fresh water (@minima), where capillary restoring forces follow Thomson's 1871 theory, see #cite(<Craik2005>,supplement:[p. 36]) and #cite(<Whitham1974>,supplement:[p. 403, Eq. (12.1)]). Omitting `density` with nonzero `surface_tension` triggers `ArgumentError`, while mistakenly passing `density = 1.0` with SI surface tension inflates $σ\/ρ$ by $1000$ and multiplies $ω$ by $27.3$.
 
 #example("tut_shoaling-3")
 
-Step 4 rescales to dimensionless solver units with length scale $L_0 = d$, speed scale $U_0 = sqrt(g d)$ and inverse Bond number $B = σ\/(ρ U_0^2 L_0)$ (@scales and @input-scale), reproducing the SI group speed to machine precision.
+Step 4 rescales to dimensionless solver units with length scale $L_0 = d$, speed scale $U_0 = sqrt(g d)$ and inverse Bond number $B = σ\/(ρ U_0^2 L_0)$, following @scales, @input-scale and #cite(<Lannes2013>,supplement:[p. 13, Eq. (1.17)]), reproducing the SI group speed to machine precision.
 
 #example("tut_shoaling-4")
 
@@ -30,11 +30,11 @@ Step 5 verifies the $k = 0$ limits and round-trip inversion of #name("wavenumber
 
 == Tutorial 2: Choosing a model for a realistic sea <tutorial-regime>
 
-A coastal buoy in $d = 10$ m depth records a wind sea with peak period $T_p = 7$ s and significant wave height $H_s = 1.6$ m. At the peak alone ($k_p d approx 1.05$), the Serre–Green–Naghdi equations sit inside their one-per-cent speed-error bound (@limits-table). Step 1 verifies that peak-only estimate (@regime and @errors-grow).
+A coastal buoy in $d = 10$ m depth records a wind sea with peak period $T_p = 7$ s and significant wave height $H_s = 1.6$ m. At the peak alone ($k_p d approx 1.05$, intermediate water under #cite(<Dean1991>,supplement:[p. 64])), the Serre–Green–Naghdi equations (derived in #cite(<Serre1953a>,supplement:[p. 860]), #cite(<Su1969>,supplement:[p. 536]) and #cite(<Green1976>,supplement:[p. 244])) sit inside their one-per-cent speed-error bound (@limits-table). Step 1 verifies that peak-only estimate alongside the parameter $"Ur"$ of #cite(<Ursell1953>,supplement:[pp. 685–687]) (@regime and @errors-grow).
 
 #example("tut_regime-1")
 
-Step 2 builds an $80$-mode discrete Pierson–Moskowitz spectrum over $[0.5 ω_p, 4 ω_p]$ and submits it to #name("check_regime") for `:serre` (@refuse and @shares). Strict mode raises #name("RegimeValidityError") because $11.7$ per cent of total variance travels with more than $10$ per cent speed error, recommending `:improved_serre`.
+Step 2 builds an $80$-mode discrete Pierson–Moskowitz spectrum, see #cite(<Holthuijsen2007>,supplement:[p. 158, Eq. (6.3.13)]), over $[0.5 ω_p, 4 ω_p]$ and submits it to #name("check_regime") for `:serre` (@refuse and @shares). Strict mode raises #name("RegimeValidityError") because $11.7$ per cent of total variance travels with more than $10$ per cent speed error, recommending `:improved_serre`, the improved-dispersion system of #cite(<Clamond2015c>,supplement:[pp. 249–251]).
 
 #example("tut_regime-2")
 
@@ -44,7 +44,7 @@ Step 3 compares all five built-in models and confirms that `:improved_serre` pas
 
 #drawing("tut_regime",placement:none,width:98%,caption:[Left: $80$-mode $7$ s Pierson–Moskowitz variance spectrum in $10$ m water shaded by Serre–Green–Naghdi speed error across the full band up to $k d approx 13.1$, showing the peak inside the safe band while $11.7$ per cent of variance lies in the refused tail. Right: warning and refusal variance shares across all five built-in models and custom BBM against the $10$ per cent threshold.]) <fig-tut_regime>
 
-Step 4 passes a custom BBM dispersion error function ($c\/c_0 = 1\/(1 + (k d)^2\/6)$, giving $26.9$ per cent refusal and $63.5$ per cent warning) directly into #name("check_regime"), checks Miche's limiting wave height (@height) and contrasts #name("ParametricSurface") on #name("BoundedBasinDomain") with #name("OverturningSurfaceError") on folded graphs.
+Step 4 passes a custom regularized Benjamin–Bona–Mahony (BBM) dispersion error function ($c\/c_0 = 1\/(1 + (k d)^2\/6)$, introduced in #cite(<Peregrine1966>,supplement:[p. 322, Eq. (3)]) and analysed in #cite(<Benjamin1972a>,supplement:[pp. 48, 54, 57, Eqs. (1.2), (2.19) and (2.25)]), giving $26.9$ per cent refusal and $63.5$ per cent warning compared with $51.7$ and $92.6$ per cent for the unidirectional long-wave equation of #cite(<Korteweg1895>,supplement:[p. 428])) directly into #name("check_regime"), checks Miche's limiting wave height (see #cite(<Holthuijsen2007>,supplement:[p. 189, Eq. (6.4.19)]), #cite(<Williams1981>,supplement:[pp. 140, 162–163]) and @height) and contrasts #name("ParametricSurface") on #name("BoundedBasinDomain") with #name("OverturningSurfaceError") on folded graphs.
 
 #example("tut_regime-4")
 
@@ -54,11 +54,11 @@ Step 5 checks exact invariance under a large $k = 0$ mean offset and shows that 
 
 == Tutorial 3: Building a symmetric, differentiable solver <tutorial-solver>
 
-Consider a $16$-site periodic focusing wave-envelope lattice $dif u_j\/dif t = i[(u_(j+1) - 2 u_j + u_(j-1))\/h^2 + γ |u_j|^2 u_j]$. Step 1 wraps it in #name("AbstractWaveProblem"), #name("AbstractWaveState") and #name("EnvelopeSurface"), declares #name("PhaseRotation"), #name("SpatialReflection") and #name("TimeReversal"), and checks equivariance (@solver and @symmetries).
+Consider a $16$-site periodic focusing wave-envelope lattice $dif u_j\/dif t = i[(u_(j+1) - 2 u_j + u_(j-1))\/h^2 + γ |u_j|^2 u_j]$, a discrete counterpart of the cubic nonlinear Schrödinger envelope equation derived in #cite(<Zakharov1968>,supplement:[p. 192, Eqs. (2.8)–(2.9)]) and #cite(<Hasimoto1972>,supplement:[p. 807, Eq. (4.5)]). Step 1 wraps it in #name("AbstractWaveProblem"), #name("AbstractWaveState") and #name("EnvelopeSurface"), declares #name("PhaseRotation"), #name("SpatialReflection") and #name("TimeReversal"), and checks equivariance (@solver and @symmetries).
 
 #example("tut_solver-1")
 
-Step 2 implements the real-linear Fréchet derivative #name("jacobian_action") and exact real-paired #name("adjoint_action") under $chevron.l a, b chevron.r_RR = "Re" sum overline(a)_j b_j$, verifying both Goldstone equivariance (@goldstone) and adjoint pairing (@operators) to $10^(-14)$.
+Step 2 implements the real-linear Fréchet derivative #name("jacobian_action") and exact real-paired #name("adjoint_action") under $chevron.l a, b chevron.r_RR = "Re" sum overline(a)_j b_j$, verifying both Goldstone equivariance (@goldstone, @Budanur2015 and #cite(<Beyn2014a>,supplement:[pp. 106–107, 114–115])) and adjoint pairing (@operators) to $10^(-14)$.
 
 #example("tut_solver-2")
 
@@ -66,19 +66,19 @@ Step 3 demonstrates how treating $|u|^2 u$ as holomorphic breaks both inner-prod
 
 #example("tut_solver-3")
 
-Step 4 implements #name("taylor_jet") through cubic order, checks bilinear polarization (@polarization) and uses #name("CheckpointingPlan")`(64, 4)` with #name("checkpoint_schedule") (@binomial-optimal) on an explicit Euler step (used solely as a simple discrete propagator for the gradient check, while the semidiscrete lattice conserves energy) to compute the exact $64$-step gradient in only $4$ stored slots ($200$ unrecorded forward steps), agreeing with central finite differences below $10^(-9)$.
+Step 4 implements #name("taylor_jet") through cubic order (following asymptotic numerical path following in #cite(<Najah1998>,supplement:[pp. 31–33])), checks bilinear polarization (@polarization) and uses #name("CheckpointingPlan")`(64, 4)` with #name("checkpoint_schedule") (@binomial-optimal, #cite(<Griewank2000>,supplement:[pp. 19–35]) and #cite(<Griewank2003>,supplement:[pp. 350–359])) on an explicit Euler step (used solely as a simple discrete propagator for the gradient check, while the semidiscrete lattice conserves energy) to compute the exact $64$-step gradient in only $4$ stored slots ($200$ unrecorded forward steps), agreeing with central finite differences below $10^(-9)$.
 
 #example("tut_solver-4")
 
 #drawing("tut_solver",placement:none,width:98%,caption:[Left: finite-difference verification V-curve for the $64$-step $4$-slot checkpointed adjoint, separating the exact real-paired adjoint from a broken holomorphic Jacobian. Right: optimal recomputation ratio $p(m, s)\/m$ against slot count $s$ for $m = 10 thin 000$ steps, highlighting the logarithmic knee at $s = ceil(log_2 m) = 14$.]) <fig-tut_solver>
 
-Step 5 sweeps the $10 thin 000$-step memory–time Pareto frontier and validates the standardized interchange layouts (@schema). Before shipping a solver, verify pairing and a finite-difference V-curve before trusting checkpointed gradients, qualify all extensions with `WaterWaveBase.` and record schema versions and units in exported files.
+Step 5 sweeps the $10 thin 000$-step memory–time Pareto frontier (see #cite(<Griewank2003>,supplement:[pp. 351, 358])) and validates the standardized interchange layouts (@schema, with `.vtu` cell identifiers following #cite(<Schroeder2000>,supplement:[p. 25])). Before shipping a solver, verify pairing and a finite-difference V-curve before trusting checkpointed gradients, qualify all extensions with `WaterWaveBase.` and record schema versions and units in exported files.
 
 #example("tut_solver-5")
 
 == Tutorial 4: Running fast in single precision safely <tutorial-precision>
 
-Running a $500 thin 000$-cell grid in `Float32` saves bandwidth, yet $u("Float32")\/u("Float64") = 2^(29) = 536 thin 870 thin 912$ means naive single-precision sums drift rapidly (@roundoff). Step 1 measures a $4.04 × 10^(-4)$ relative drift in a `Float32` energy sum (already triggering `:warn` in #name("assess_precision")), which #name("accumulator_precision") eliminates cleanly.
+Running a $500 thin 000$-cell grid in `Float32` saves bandwidth, yet $u("Float32")\/u("Float64") = 2^(29) = 536 thin 870 thin 912$ means naive single-precision sums drift rapidly (@roundoff and #cite(<Higham2002>,supplement:[pp. 37–38, 63–64])). Step 1 measures a $4.04 × 10^(-4)$ relative drift in a `Float32` energy sum (already triggering `:warn` in #name("assess_precision")), which #name("accumulator_precision") eliminates cleanly, matching the mixed-precision mitigation strategy of #cite(<Klower2020>,supplement:[pp. 1, 12–15]).
 
 #example("tut_precision-1")
 
@@ -86,7 +86,7 @@ Step 2 monitors a `Float32` #name("PeriodicBoxDomain") with #name("spectral_tail
 
 #example("tut_precision-2")
 
-Step 3 solves an ill-conditioned $2 × 2$ linear system across $κ = 400$, $4 × 10^4$ and $4 × 10^6$ beside #name("conditioning_error_bound") (@conditioning), then verifies that $κ = 10^(13)$ requires $58$ significand bits and jumps directly from `Float32` to `BigFloat`.
+Step 3 solves an ill-conditioned $2 × 2$ linear system across $κ = 400$, $4 × 10^4$ and $4 × 10^6$ beside #name("conditioning_error_bound") (@conditioning and #cite(<Higham2002>,supplement:[pp. 120–121, Theorem 7.2])), then verifies that $κ = 10^(13)$ requires $58$ significand bits and jumps directly from `Float32` to `BigFloat`.
 
 #example("tut_precision-3")
 
@@ -96,6 +96,6 @@ Step 4 extends `WaterWaveBase.escalate_precision` on a custom solver pair and ru
 
 #example("tut_precision-4")
 
-Step 5 tests a GPU-only ladder `(Float32, Float64)` at $κ = 10^(13)$ (verifying `:exhausted`), confirms that #name("escalate_precision") refuses precision narrowing with `ArgumentError`, and promotes #name("BoundedBasinDomain") and #name("CoastalGridDomain"). In production runs, widen clocks and global invariants with #name("accumulator_precision"), calibrate `backward_factor`, check `:exhausted` before trusting high-$κ$ solves and store perturbation elevation rather than total depth over deep water.
+Step 5 tests a GPU-only ladder `(Float32, Float64)` at $κ = 10^(13)$ (verifying `:exhausted`), confirms that #name("escalate_precision") refuses precision narrowing with `ArgumentError`, and promotes #name("BoundedBasinDomain") and #name("CoastalGridDomain"). In production runs, widen clocks and global invariants with #name("accumulator_precision"), calibrate `backward_factor` (see #cite(<Higham2002>,supplement:[pp. 120–121])), check `:exhausted` before trusting high-$κ$ solves and store perturbation elevation rather than total depth over deep water (see #cite(<Klower2020>,supplement:[pp. 12–15])).
 
 #example("tut_precision-5")

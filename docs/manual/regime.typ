@@ -10,7 +10,7 @@ Take gravity alone and put $ξ=k d$. By @dispersion the speed of a crest satisfi
 
 == Five simple speeds <five>
 
-A model of long waves replaces $tanh(ξ)/ξ$ by a simpler expression $r(ξ)$ and moves a small wave at $c_m=sqrt(g d r)$. The Korteweg–de Vries equation is written for the speed itself, $c_m=sqrt(g d)(1-ξ^2\/6)$, which can change its sign.
+A model of long waves replaces $tanh(ξ)/ξ$ by a simpler expression $r(ξ)$ and moves a small wave at $c_m=sqrt(g d r)$. The five rows below compare the shallow water equations (see #cite(<Craik2004>,supplement:[p. 19]) and #cite(<Whitham1974>,supplement:[pp. 456–459])), the Korteweg–de Vries equation (see #cite(<Boussinesq1877>,supplement:[p. 360]) and #cite(<Korteweg1895>,supplement:[p. 428]), written for the speed itself, $c_m=sqrt(g d)(1-ξ^2\/6)$, which can change its sign), the equations of Serre, Green and Naghdi (see #cite(<Serre1953a>,supplement:[p. 860]), #cite(<Su1969>,supplement:[p. 536]) and #cite(<Green1976>,supplement:[p. 244])), their improved-dispersion form (see #cite(<Clamond2015c>,supplement:[pp. 249–251])) and the deep-water limit (see #cite(<Whitham1974>,supplement:[p. 405])).
 
 #table(columns:(1.5fr,1.05fr,.75fr), align:(left,center,center),
  table.header([*Model*],[$r=c_m^2/(g d)$],[*First error*]),
@@ -51,7 +51,7 @@ For $n=0,1,2$ it equals $150$, $70$ and $4$, which the second product removes. F
 In the second row the ratio of speeds is $(1-ξ^2\/6)sqrt(s)$. Comparing the two series term by term gives $sinh x-x ⩽ (x^2\/6) sinh x$ for $x>0$, since $x^(2n+1)\/(2n+1)! ⩽ (x^2\/6)x^(2n-1)\/(2n-1)!$ for $n ⩾ 1$. With $x=2ξ$ in @growth this yields $s'\/(2s) ⩽ ξ\/3$. For $0<ξ<sqrt(6)$ the logarithmic derivative of the ratio is therefore at most $ξ\/3-2ξ\/(6-ξ^2)<0$. For $ξ ⩾ sqrt(6)$ the first factor is at most zero and decreases while $sqrt(s)$ is positive and increases, so the product decreases too. It starts from one at $ξ=0$.
 ]
 
-To obtain @limits-table bisect $[0,20]$ for 200 steps at 256 bits, retaining the side where the absolute error crosses the chosen level. The errors bracket all four levels by substitution at the endpoints and @errors-grow gives uniqueness. The second row deserves a warning. Its speed vanishes at $k d=sqrt(6) ≈ 2.45$, and shorter waves run backwards. An initial condition with a jump contains such waves whatever its length.
+To obtain @limits-table bisect $[0,20]$ for 200 steps at 256 bits, retaining the side where the absolute error crosses the chosen level. The errors bracket all four levels by substitution at the endpoints and @errors-grow gives uniqueness. The second row deserves a warning. Its speed vanishes at $k d=sqrt(6) ≈ 2.45$, and shorter waves run backwards, a short-wave defect analysed in #cite(<Benjamin1972a>,supplement:[p. 56, Eq. (2.23)]). An initial condition with a jump contains such waves whatever its length.
 
 == What the amplitude adds <height>
 
@@ -65,7 +65,7 @@ When Ur is small a long train is close to a sine. As it grows the crests sharpen
 
 The tsunami is shallow and its number of Ursell is small. The swell needs dispersion. The formula above puts its next harmonic near a quarter of its amplitude, so its shape needs a nonlinear model as well. The deep-water formula suits only the wind wave. Every model listed under a wave moves a small wave of its length with an error below one per cent. The program takes amplitudes. For a sine the amplitude is half the height from trough to crest.
 
-How high can a wave be? The highest waves over a flat bed end in a corner. Stokes showed in 1880 that its angle is 120 degrees, and #cite(<Williams1981>,supplement:[pp. 140, 155, 162–163]) computed the waves for all depths. From trough to crest they reach $0.141 λ$ in deep water, and a solitary wave reaches $0.833 d$. On the 22 tabulated pairs $(d\/λ,H_w\/d)$ from pp. 162–163, the largest relative excess of the estimate $0.141063 λ thin tanh(k d)$ over the height $H_w$ is #number("heightRule") per cent at a wavelength of #number("heightRuleLength") depths. Estimates of this form go back to Miche in 1944, see #cite(<Holthuijsen2007>,supplement:[p. 189, Eq. (6.4.19)]). Long before that height a wave is no longer a sine. Its harmonic of wavenumber $2k$ travels with the crests, and a model has to carry this shorter wave as well.
+How high can a wave be? The highest waves over a flat bed end in a corner. Stokes showed in 1880 that its angle is 120 degrees (see #cite(<Craik2005>,supplement:[p. 37])), and #cite(<Williams1981>,supplement:[pp. 140, 155, 162–163]) computed the waves for all depths. From trough to crest they reach $0.141 λ$ in deep water, and a solitary wave reaches $0.833 d$. On the 22 tabulated pairs $(d\/λ,H_w\/d)$ from pp. 162–163, the largest relative excess of the estimate $0.141063 λ thin tanh(k d)$ over the height $H_w$ is #number("heightRule") per cent at a wavelength of #number("heightRuleLength") depths. Estimates of this form go back to Miche in 1944, see #cite(<Holthuijsen2007>,supplement:[p. 189, Eq. (6.4.19)]). Long before that height a wave is no longer a sine. Its harmonic of wavenumber $2k$ travels with the crests, and a model has to carry this shorter wave as well.
 
 == What happens at the limits of depth? <ratio-limits>
 

@@ -19,7 +19,7 @@ Lengths, gravity and density must stay positive and finite. Finite depth must st
 
 ## Scale a wave
 
-For length L and speed U divide time by `L/U`, gravity by `U²/L`, potential by `LU` and tension by `ρU²L`. Multiply angular wavenumber by L. With depth as length and `√(gd)` as speed, the following two answers describe the same packet.
+For length L and speed U divide time by `L/U`, gravity by `U²/L`, potential by `LU` and tension by `ρU²L`. Multiply angular wavenumber by L, leaving the dimensionless depth `kd` and Bond number `B = σ/(ρ g d²)` unchanged, see [Whitham1974](@cite), p. 403. When elevation amplitude and horizontal wavelength use separate scales, keep track of the amplitude ratio `a/d` and squared depth ratio `(d/L)²` as in [Lannes2013](@cite), p. 13, Eq. (1.17). With depth as length and `√(gd)` as speed, the following two answers describe the same packet.
 
 [units](@example)
 

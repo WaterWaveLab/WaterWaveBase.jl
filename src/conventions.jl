@@ -257,6 +257,11 @@ Use `Inf` for deep water. Give positive gravity `g` in m/s², surface tension
 `σ ⩾ 0` in N/m and positive density `ρ` in kg/m³. Only a positive surface
 tension needs the density. All values except depth must be finite. The same
 relation holds in any consistent units, and [`wavenumber`](@ref) inverts it.
+For the history of the gravity relation (Laplace, Poisson, Airy) and capillary
+ripples (Thomson) see [Craik (2004)](@cite:Craik2004), pp. 3, 6 and 19, and
+[Craik (2005)](@cite:Craik2005), p. 36; both effects stand together in
+[Whitham (1974)](@cite:Whitham1974), p. 403, Eq. (12.1), and
+[Lannes (2013)](@cite:Lannes2013), p. 15.
 
 ```jldoctest
 julia> using WaterWaveBase
@@ -280,7 +285,9 @@ end
 
 Return the positive speed of a crest, `ω/k` in m/s. Use a wavenumber
 magnitude in rad/m, a depth in metres and positive gravity in m/s².
-Surface tension in N/m and density in kg/m³ follow `linear_dispersion`.
+Surface tension in N/m and density in kg/m³ follow `linear_dispersion`, see
+[Whitham (1974)](@cite:Whitham1974), p. 403, and
+[Lannes (2013)](@cite:Lannes2013), p. 15.
 At `k = 0` the limit is `sqrt(g * depth)`, infinite for infinite depth.
 
 ```jldoctest
@@ -305,7 +312,10 @@ Return the positive speed of a narrow wave packet, `dω/dk` in m/s. Give
 wavenumber magnitude in rad/m, depth in metres and positive gravity in m/s².
 Surface tension in N/m and density in kg/m³ follow `linear_dispersion`.
 At `k = 0` the speed tends to `sqrt(g * depth)`, infinite in deep water.
-In deep water a packet of pure gravity waves moves half as fast as its crests.
+In deep water a packet of pure gravity waves moves half as fast as its crests,
+see [Craik (2005)](@cite:Craik2005), p. 36,
+[Whitham (1974)](@cite:Whitham1974), pp. 403–405, and
+[Lannes (2013)](@cite:Lannes2013), p. 22.
 
 ```jldoctest
 julia> using WaterWaveBase
@@ -332,9 +342,11 @@ end
 Return the wavenumber magnitude `k` in rad/m of a small wave of angular
 frequency `ω ⩾ 0` in rad/s. For a wave of period `T` in seconds write
 `ω = 2π/T`, and the wavelength is `2π/k`. The function inverts
-[`linear_dispersion`](@ref) and takes the same depth, gravity, surface tension
-and density. Zero frequency gives zero wavenumber. If the result would vanish
-or overflow, change units or use a wider type.
+[`linear_dispersion`](@ref) (the gravity–capillary relation of
+[Whitham (1974)](@cite:Whitham1974), p. 403, Eq. (12.1)) and takes the same
+depth, gravity, surface tension and density. Zero frequency gives zero
+wavenumber. If the result would vanish or overflow, change units or use a
+wider type.
 
 ```jldoctest
 julia> using WaterWaveBase

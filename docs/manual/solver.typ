@@ -8,7 +8,7 @@ Choose length $L_0$, speed $U_0$ and reference density equal to the fluid densit
 $ k' = k L_0, quad ω'=ω L_0/U_0, quad c'=c/U_0, quad c'_g=c_g/U_0. $
 Here primes denote scaled quantities. In @bernoulli each velocity squared carries a factor $U_0^2$. Curvature carries a factor $1/L_0$. Dividing through gives
 $ g'=(g L_0)/U_0^2, quad p'=p/(ρ U_0^2), quad σ'=σ/(ρ U_0^2 L_0), quad ρ'=1. $ <scaled>
-Substituting in @dispersion leaves $k d$, $B$ and the speed ratio unchanged. The following choices set one of the two restoring coefficients to one.
+Substituting in @dispersion leaves $k d$, $B$ and the speed ratio unchanged (see #cite(<Whitham1974>,supplement:[p. 403])). The following choices set one of the two restoring coefficients to one.
 
 #table(columns:(1.55fr,1fr,1fr,1fr,1fr), align:(left,center,center,center,center),
  table.header([*Unit of length*],[$L_0$],[$U_0$],[$g'$],[$σ'$]),
@@ -73,7 +73,7 @@ A pass says nothing about spatial convergence. This mode is exact in space by co
 
 A #name("PeriodicBoxDomain") gives periods and counts. Its defaults are infinite depth and unit gravity and density. A #name("BoundedBasinDomain") stores the vertical bounds last and defaults to standard gravity and fresh water. A #name("CoastalGridDomain") specifies horizontal bounds, the datum and the number of nested levels, with standard gravity and seawater by default. For spherical coordinates give longitude first and latitude second, in degrees. A transect has longitude alone. Convert an angular interval to a distance along the chosen direction before computing a wavenumber in radians per metre.
 
-A graph gives one elevation per horizontal point. For a parametric surface preserve the node order and orientation. For an envelope agree on carrier and reconstruction before comparing elevations. Check the version before reading a file. The solver supplies its own reader and writer.
+A graph gives one elevation per horizontal point. For a parametric surface preserve the node order and orientation. For a wave envelope (as in #cite(<Zakharov1968>,supplement:[p. 192]) and #cite(<Hasimoto1972>,supplement:[p. 807])) agree on carrier and reconstruction before comparing elevations. Check the version before reading a file. The solver supplies its own reader and writer.
 
 == What can a reader infer from a state? <metadata>
 
