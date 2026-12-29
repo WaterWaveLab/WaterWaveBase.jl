@@ -15,6 +15,8 @@ Subtype [`AbstractWaveProblem`](@ref) and [`AbstractWaveState`](@ref) over [`Per
 
 [tut_solver-1](@example)
 
+[Three discrete symmetries of the 16-site focusing envelope lattice: phase rotation with tangent Goldstone arrows in the complex plane, spatial reflection about the origin, and complex-conjugate time reversal.](@drawing:tut_solver_symmetries)
+
 ## Step 2: Implement matrix-free Jacobian and real-paired adjoint
 
 Because `|u|² u` depends on `conj(u)`, the directional Fréchet derivative is real-linear: `J(u) v = i (Δ_h v + γ (2 |u|² v + u² conj(v)))`. Under the real Hilbert pairing `⟨a, b⟩_ℝ = Re ∑ conj(a_j) b_j`, its exact adjoint is `J(u)* w = −i Δ_h w + i γ (−2 |u|² w + u² conj(w))`. Implement [`jacobian_action`](@ref) and [`adjoint_action`](@ref) and verify both Goldstone equivariance and the pairing identity to `10⁻¹⁴`. See [operators](@manual).
@@ -34,6 +36,8 @@ Implement [`taylor_jet`](@ref) through cubic order (supporting asymptotic numeri
 [tut_solver-4](@example)
 
 [Left: finite-difference directional-derivative verification V-curve over 64 steps with 4 checkpoints, separating the exact real-paired adjoint from the broken holomorphic derivative. Right: optimal recomputation factor against checkpoint count for 10,000 steps, highlighting the logarithmic knee at 14 slots.](@drawing:tut_solver)
+
+[Animated 64-step, 4-slot Griewank–Walther binomial checkpointing sweep on the focusing discrete NLS lattice, showing forward envelope recomputation, checkpoint storage and restoration across the four slots, and backward adjoint sensitivity propagation.](@animation:tut_solver_anim)
 
 ## Step 5: Memory–time frontier, export schemas and checklist
 

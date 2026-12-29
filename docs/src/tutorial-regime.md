@@ -21,6 +21,8 @@ Real wind seas carry substantial variance above the peak frequency. Build an 80-
 
 [tut_regime-2](@example)
 
+[Animated evolution of the 80-mode 7 s Pierson–Moskowitz coastal sea in 10 m depth comparing exact linear Airy propagation against classical Serre–Green–Naghdi (which develops visible phase lag in the high-wavenumber tail) and improved Serre–Green–Naghdi.](@animation:tut_regime_anim)
+
 ## Step 3: Compare the full hierarchy and recover cleanly
 
 Query [`check_regime`](@ref) with `regime_check = :off` across all five built-in models to inspect both the warning share (`> 2.5%` speed error) and refusal share (`> 10%` speed error), then confirm that `:improved_serre` passes strict mode cleanly with `2.8%` refusal share.
@@ -34,6 +36,8 @@ Query [`check_regime`](@ref) with `regime_check = :off` across all five built-in
 Any solver with its own dispersion relation can pass a custom relative-error function `e(kd)` directly into [`check_regime`](@ref). Testing the regularized Benjamin–Bona–Mahony (BBM) model (`c / c₀ = 1 / (1 + (kd)² / 6)`, introduced for undular bores in [Peregrine1966](@cite), p. 322, Eq. (3), and analysed with its bounded dispersion in [Benjamin1972a](@cite), pp. 48, 54 and 57, Eqs. (1.2), (2.19) and (2.25)) nearly halves the bad tail of the unidirectional long-wave equation of [Korteweg1895](@cite), p. 428 (`26.9%` refusal and `63.5%` warning versus `51.7%` and `92.6%`), yet still exceeds 10 per cent on this sea. Because linear speed checks do not guard breaking or overturning, also check Miche's wave-height limit (`6.60 m`, see [Holthuijsen2007](@cite), p. 189, Eq. (6.4.19), [Williams1981](@cite), pp. 140 and 162–163, and [height](@manual)) and note that a multi-valued crest requires [`ParametricSurface`](@ref) on a [`BoundedBasinDomain`](@ref) rather than a graph (where `surface_elevation` raises [`OverturningSurfaceError`](@ref)).
 
 [tut_regime-4](@example)
+
+[Left: linear phase-speed ratios across relative depth comparing exact Airy dispersion against improved Serre, classical Serre, custom BBM, and KdV inside the ±10 per cent guard band. Right: single-valued GraphSurface compared with an overturning ParametricSurface whose folded overhang raises OverturningSurfaceError.](@drawing:tut_regime_surfaces)
 
 ## Step 5: Boundary check and real-sea checklist
 

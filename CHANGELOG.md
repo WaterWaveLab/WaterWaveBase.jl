@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.1.2
+
+- Add five new static SVG illustrations (`tut_shoaling_schematic`, `tut_shoaling_capillary`, `tut_regime_surfaces`, `tut_solver_symmetries`, and `tut_precision_ladder`) across all four tutorials (`tutorial-shoaling`, `tutorial-regime`, `tutorial-solver`, and `tutorial-precision`).
+- Add four physics-accurate wave animations (`tut_shoaling_anim`, `tut_regime_anim`, `tut_solver_anim`, and `tut_precision_anim`) as looping GIFs for the online documentation alongside synchronized four-panel static key-frame SVG montages for the 89-page Typst PDF manual and print view.
+
 ## 0.1.1
 
 - Add verified primary bibliographic citations across all public Julia docstrings (`src/**/*.jl`), online pages, tutorials, model catalogue entries, and the 87-page PDF manual (`refs.bib` expanded from 27 to 32 verified works), linked directly to the permanent sidebar Bibliography.

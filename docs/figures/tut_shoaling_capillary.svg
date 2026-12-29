@@ -1,0 +1,897 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 438.301555 202.334618" role="img" aria-label="Left panel, angular frequency of fresh-water waves on 5 cm depth showing the 27.3-fold frequency inflation when unit density is mistakenly combined with SI surface tension at 1 cm wavelength. Right panel, dimensionless group speed curves for three inverse Bond numbers confirming exact collapse of the 1 cm ripple between SI and dimensionless units." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_shoaling_capillary-figure_1">
+  <g id="tut_shoaling_capillary-patch_1">
+   <path d="M 0 202.334618  L 438.301555 202.334618  L 438.301555 0  L 0 0  L 0 202.334618  z " fill="none" />
+  </g>
+  <g id="tut_shoaling_capillary-axes_1">
+   <g id="tut_shoaling_capillary-patch_2">
+    <path d="M 37.77 167.965321  L 204.999654 167.965321  L 204.999654 52.175672  L 37.77 52.175672  L 37.77 167.965321  z " fill="none" />
+   </g>
+   <g id="tut_shoaling_capillary-matplotlib.axis_1">
+    <g id="tut_shoaling_capillary-xtick_1">
+     <g id="tut_shoaling_capillary-line2d_1">
+      <defs>
+       <path id="tut_shoaling_capillary-m9747478fbc" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="56.319845" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_1">
+      
+      <g transform="translate(50.857345 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_shoaling_capillary-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="tut_shoaling_capillary-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="tut_shoaling_capillary-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-xtick_2">
+     <g id="tut_shoaling_capillary-line2d_2">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="81.490416" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_2">
+      
+      <g transform="translate(79.281666 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_shoaling_capillary-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-xtick_3">
+     <g id="tut_shoaling_capillary-line2d_3">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="139.934672" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_3">
+      
+      <g transform="translate(137.725922 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-xtick_4">
+     <g id="tut_shoaling_capillary-line2d_4">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="190.275814" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_4">
+      
+      <g transform="translate(185.858314 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_shoaling_capillary-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-32" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_5">
+     
+     <g transform="translate(79.279827 194.774618) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineOI-3bb" d="M 3194 384  L 3085 493  C 2918 326 2829 314 2701 314  C 2515 314 2496 531 2451 1370  L 2342 3642  C 2310 4397 1990 4467 1818 4467  C 1581 4467 1344 4269 1133 4026  L 1210 3917  C 1350 4013 1517 4077 1670 4077  C 1837 4077 2035 3942 2080 3059  L 2093 2784  L 134 0  L 262 -77  C 403 -26 563 -6 730 0  L 2112 2323  L 2189 806  C 2214 211 2291 -77 2592 -77  C 2765 -77 3027 134 3194 384  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(261.599976 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(306.299973 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-67" transform="translate(360.499969 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-74" transform="translate(410.499954 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-68" transform="translate(442.099945 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(495.899933 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(520.899918 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-3bb" transform="translate(545.899902 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(595.299896 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(620.299881 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(650.099869 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(692.899857 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(771.899841 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-matplotlib.axis_2">
+    <g id="tut_shoaling_capillary-ytick_1">
+     <g id="tut_shoaling_capillary-line2d_5">
+      <defs>
+       <path id="tut_shoaling_capillary-meaec7120b1" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="37.77" y="157.673589" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_6">
+      
+      <g transform="translate(19.015 160.98894) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(93.75411 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_2">
+     <g id="tut_shoaling_capillary-line2d_6">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="37.77" y="131.811066" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_7">
+      
+      <g transform="translate(19.015 135.126418) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-32" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_3">
+     <g id="tut_shoaling_capillary-line2d_7">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="37.77" y="105.948544" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_8">
+      
+      <g transform="translate(19.015 109.263895) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_shoaling_capillary-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-33" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_4">
+     <g id="tut_shoaling_capillary-line2d_8">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="37.77" y="80.086021" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_9">
+      
+      <g transform="translate(19.015 83.401373) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_shoaling_capillary-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-34" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_5">
+     <g id="tut_shoaling_capillary-line2d_9">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="37.77" y="54.223499" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_10">
+      
+      <g transform="translate(19.015 57.53885) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" transform="translate(93.75411 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_11">
+     
+     <g transform="translate(12.495 171.652997) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-71" d="M 2061 2355  C 2189 2214 2214 2118 2214 1965  L 2214 493  C 2214 378 2208 346 2125 301  C 1971 224 1798 218 1702 218  C 1331 218 774 486 774 1453  C 774 2118 1043 2592 1555 2592  C 1747 2592 1920 2509 2061 2355  z M 2214 -710  C 2214 -1242 2144 -1267 1754 -1286  C 1715 -1325 1715 -1459 1754 -1498  C 1978 -1491 2214 -1485 2470 -1485  C 2726 -1485 2970 -1491 3181 -1498  C 3219 -1459 3219 -1325 3181 -1286  C 2790 -1267 2720 -1242 2720 -710  L 2720 2669  C 2720 2758 2694 2829 2624 2829  C 2579 2829 2541 2778 2490 2707  C 2406 2592 2381 2573 2304 2618  C 2099 2752 1850 2810 1581 2810  C 800 2810 224 2170 224 1325  C 224 730 627 -64 1549 -64  C 1722 -64 1926 -32 2042 32  C 2189 122 2214 134 2214 0  L 2214 -710  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineOI-3c9" d="M 4173 1638  C 4173 2368 3571 2733 3392 2829  L 3277 2707  C 3635 2310 3725 1952 3725 1677  C 3725 1555 3706 1446 3686 1357  C 3546 736 3334 141 2778 141  C 2438 141 2330 390 2285 838  C 2419 1056 2618 1530 2618 1702  C 2618 1779 2586 1818 2470 1818  C 2253 1818 2106 1370 2106 966  C 2106 915 2106 870 2112 819  C 1830 365 1600 141 1344 141  C 1024 141 870 307 870 672  C 870 806 890 979 934 1178  C 1139 2042 1811 2592 2022 2701  L 1978 2829  C 1325 2483 410 1741 410 685  C 410 115 768 -77 1203 -77  C 1542 -77 1830 115 2138 595  C 2195 90 2496 -77 2803 -77  C 3795 -77 4173 1152 4173 1638  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-41" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(69.499985 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-67" transform="translate(123.699982 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-75" transform="translate(173.699966 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(226.799957 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(253.199951 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(298.899948 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(336.099945 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-66" transform="translate(361.09993 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(392.099915 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(429.299911 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-71" transform="translate(473.999908 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-75" transform="translate(524.299896 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(577.399887 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(622.099884 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(676.299881 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-79" transform="translate(719.099869 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(770.599854 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(795.599838 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-3c9" transform="translate(820.599823 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(883.599808 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(908.599792 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(938.39978 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(975.599777 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-64" transform="translate(1021.299774 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2f" transform="translate(1071.899765 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(1104.199753 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(1143.199738 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_10">
+    <path d="M 37.77 108.027857  L 56.662053 116.495238  L 69.256755 121.90683  L 79.052634 125.886883  L 87.449102 129.071738  L 95.145865 131.76339  L 102.842627 134.210973  L 110.539389 136.408728  L 118.236151 138.372084  L 126.632619 140.284205  L 136.428499 142.278906  L 148.323495 144.466085  L 166.515842 147.556043  L 183.308778 150.46661  L 193.804363 152.516305  L 202.900537 154.512303  L 204.999654 155.003465  L 204.999654 155.003465  " clip-path="url(#tut_shoaling_capillary-p26b960050a)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <defs>
+     <path id="tut_shoaling_capillary-m1c6c58fb5b" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " />
+    </defs>
+    <g clip-path="url(#tut_shoaling_capillary-p26b960050a)">
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="37.77" y="108.027857" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="58.76117" y="117.414453" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="79.75234" y="126.161112" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="100.74351" y="133.568381" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="121.73468" y="139.19524" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="142.72585" y="143.461973" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="163.71702" y="147.088269" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="184.70819" y="150.726146" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_11">
+    <path d="M 37.77 127.769022  L 176.311722 149.306122  L 187.507012 151.304828  L 197.302892 153.286392  L 204.999654 155.021756  L 204.999654 155.021756  " clip-path="url(#tut_shoaling_capillary-p26b960050a)" fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <defs>
+     <path id="tut_shoaling_capillary-m418ec28c55" d="M -0 2.828427  L 2.828427 0  L 0 -2.828427  L -2.828427 -0  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_shoaling_capillary-p26b960050a)">
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="37.77" y="127.769022" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="58.76117" y="131.015364" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="79.75234" y="134.261705" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="100.74351" y="137.508047" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="121.73468" y="140.754389" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="142.72585" y="144.00083" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="163.71702" y="147.263492" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="184.70819" y="150.781882" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_12">
+    <path d="M 37.77 69.413585  L 158.119374 125.127435  L 193.104658 141.266298  L 204.999654 146.887541  L 204.999654 146.887541  " clip-path="url(#tut_shoaling_capillary-p26b960050a)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <defs>
+     <path id="tut_shoaling_capillary-m7d0da90d93" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#tut_shoaling_capillary-p26b960050a)">
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="37.77" y="69.413585" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="58.76117" y="79.152235" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="79.75234" y="88.890067" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="100.74351" y="98.625303" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="121.73468" y="108.352304" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="142.72585" y="118.053392" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="163.71702" y="127.689556" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="184.70819" y="137.337886" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_13">
+    <path d="M 81.490416 167.965321  L 81.490416 52.175672  " clip-path="url(#tut_shoaling_capillary-p26b960050a)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.9" />
+   </g>
+   <g id="tut_shoaling_capillary-patch_3">
+    <path d="M 37.77 167.965321  L 37.77 52.175672  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_shoaling_capillary-patch_4">
+    <path d="M 37.77 167.965321  L 204.999654 167.965321  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_shoaling_capillary-text_12">
+    
+    <g transform="translate(37.77 46.175672) scale(0.092 -0.092)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_shoaling_capillary-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="tut_shoaling_capillary-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+      <path id="tut_shoaling_capillary-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      <path id="tut_shoaling_capillary-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="tut_shoaling_capillary-LinLibertineOI-3c1" d="M 3238 1811  C 3238 2387 2867 2829 2266 2829  C 1984 2829 1670 2726 1357 2451  C 1165 2278 941 2061 736 1178  L 454 -45  C 269 -838 134 -1171 0 -1389  L 45 -1504  L 550 -1306  C 659 -1050 736 -742 819 -371  L 928 102  C 1069 -6 1203 -70 1459 -70  C 2643 -70 3238 1107 3238 1811  z M 1594 122  C 1325 122 1146 262 1011 454  L 1242 1459  C 1459 2394 1837 2586 2093 2586  C 2451 2586 2707 2374 2707 1830  C 2707 1344 2483 122 1594 122  z " transform="scale(0.015625)" />
+      <path id="tut_shoaling_capillary-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(29.799988 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(75.499985 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(105.299973 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(130.299957 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-53" transform="translate(155.299942 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-49" transform="translate(203.799927 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(233.499924 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(258.499908 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(301.299896 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(346.999893 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(398.899887 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(425.999878 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(452.399872 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(478.799866 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(524.499863 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-79" transform="translate(561.69986 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(613.199844 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(638.199829 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(675.399826 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(702.499817 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(754.399811 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(806.299805 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(832.699799 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(877.399796 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-76" transform="translate(902.39978 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(952.099777 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(991.099762 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(1013.099747 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-3c1" transform="translate(1038.099731 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(1101.959726 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(1172.619708 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(1219.119693 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-74" transform="translate(1244.119678 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(1275.719669 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(1312.919666 0.203125)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(1358.619662 0.203125)" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-PathCollection_1">
+    <defs>
+     <path id="tut_shoaling_capillary-C0_0_4b89b9b63e" d="M 0 2.738613  C 0.726289 2.738613 1.422928 2.450055 1.936492 1.936492  C 2.450055 1.422928 2.738613 0.726289 2.738613 -0  C 2.738613 -0.726289 2.450055 -1.422928 1.936492 -1.936492  C 1.422928 -2.450055 0.726289 -2.738613 0 -2.738613  C -0.726289 -2.738613 -1.422928 -2.450055 -1.936492 -1.936492  C -2.450055 -1.422928 -2.738613 -0.726289 -2.738613 0  C -2.738613 0.726289 -2.450055 1.422928 -1.936492 1.936492  C -1.422928 2.450055 -0.726289 2.738613 0 2.738613  z " />
+    </defs>
+    <g clip-path="url(#tut_shoaling_capillary-p26b960050a)">
+     <use xlink:href="#tut_shoaling_capillary-C0_0_4b89b9b63e" x="81.490416" y="126.835721" fill="#17365d" stroke="#17365d" />
+    </g>
+    <g clip-path="url(#tut_shoaling_capillary-p26b960050a)">
+     <use xlink:href="#tut_shoaling_capillary-C0_0_4b89b9b63e" x="81.490416" y="89.696287" fill="#8e2a3f" stroke="#8e2a3f" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-legend_1">
+    <g id="tut_shoaling_capillary-line2d_14">
+     <path d="M 74.864827 11.12  L 84.464827 11.12  L 94.064827 11.12  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="84.464827" y="11.12" fill="#ffffff" stroke="#17365d" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_13">
+     
+     <g transform="translate(98.864827 13.92) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-39" d="M 2144 1869  C 1939 1728 1728 1722 1619 1722  C 992 1722 851 2336 851 2656  C 851 3360 1120 3680 1434 3680  C 1837 3680 2202 3462 2202 2368  C 2202 2221 2182 2048 2144 1869  z M 2086 1632  C 1914 1050 1510 403 659 90  C 659 13 685 -45 736 -77  C 1382 115 1779 384 2138 800  C 2534 1261 2733 1843 2733 2349  C 2733 3648 1997 3904 1504 3904  C 666 3904 320 3091 320 2541  C 320 1990 614 1498 1485 1498  C 1651 1498 1894 1549 2086 1632  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-45" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-78" transform="translate(55.699997 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(104.699982 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(150.399979 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-74" transform="translate(193.199966 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(224.799957 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-53" transform="translate(249.799942 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-49" transform="translate(298.299927 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(327.999924 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(352.999908 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-3c1" transform="translate(382.799896 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(446.659891 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-39" transform="translate(517.319873 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-39" transform="translate(563.819858 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-38" transform="translate(610.319843 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(656.819827 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-32" transform="translate(678.819812 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(725.319797 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-line2d_15">
+     <path d="M 74.864827 21.44  L 84.464827 21.44  L 94.064827 21.44  " fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="84.464827" y="21.44" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_14">
+     
+     <g transform="translate(98.864827 24.24) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineO-47" d="M 2413 4211  C 1344 4211 237 3373 237 1965  C 237 813 1030 -64 2253 -64  C 3008 -64 3603 96 4038 467  C 3968 525 3936 576 3936 646  L 3936 1389  C 3936 1613 4045 1677 4230 1696  C 4269 1734 4269 1888 4230 1926  C 4077 1920 3917 1914 3661 1914  C 3443 1914 3149 1920 2867 1926  C 2829 1888 2829 1734 2867 1696  C 3213 1664 3392 1645 3392 1389  L 3392 410  C 3174 205 2746 166 2400 166  C 1389 166 851 1248 851 2093  C 851 3213 1574 3981 2323 3981  C 3251 3981 3514 3450 3680 2899  C 3750 2893 3814 2906 3891 2938  C 3872 3206 3846 3462 3744 3923  C 3360 3987 3123 4211 2413 4211  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-47" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(68.499985 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(105.699982 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-76" transform="translate(151.399979 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(201.099976 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-74" transform="translate(228.199966 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-79" transform="translate(259.799957 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(311.299942 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(336.299927 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(386.699921 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(440.899918 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-79" transform="translate(467.299911 0)" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-line2d_16">
+     <path d="M 74.864827 31.7925  L 84.464827 31.7925  L 94.064827 31.7925  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="84.464827" y="31.7925" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_15">
+     
+     <g transform="translate(98.864827 34.5925) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-d7" d="M 1971 1856  L 2758 2643  L 2534 2867  L 1754 2080  L 973 2867  L 742 2643  L 1530 1856  L 742 1075  L 973 851  L 1754 1632  L 2534 851  L 2758 1075  L 1971 1856  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(132.299988 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(182.699982 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-67" transform="translate(236.899979 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(286.899963 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-3c1" transform="translate(311.899948 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(375.759943 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(446.419925 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(492.91991 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(514.919894 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(561.419879 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(586.419864 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-32" transform="translate(616.219852 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-37" transform="translate(662.719836 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(709.219821 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-33" transform="translate(731.219806 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-d7" transform="translate(777.719791 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(832.719775 0.203125)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="tut_shoaling_capillary-axes_2">
+   <g id="tut_shoaling_capillary-patch_5">
+    <path d="M 246.495134 167.965321  L 413.724788 167.965321  L 413.724788 52.175672  L 246.495134 52.175672  L 246.495134 167.965321  z " fill="none" />
+   </g>
+   <g id="tut_shoaling_capillary-matplotlib.axis_3">
+    <g id="tut_shoaling_capillary-xtick_5">
+     <g id="tut_shoaling_capillary-line2d_17">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="252.131963" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_16">
+      
+      <g transform="translate(246.669463 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-xtick_6">
+     <g id="tut_shoaling_capillary-line2d_18">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="310.297559" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_17">
+      
+      <g transform="translate(308.088809 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-xtick_7">
+     <g id="tut_shoaling_capillary-line2d_19">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="368.463156" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_18">
+      
+      <g transform="translate(364.045656 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-xtick_8">
+     <g id="tut_shoaling_capillary-line2d_20">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-m9747478fbc" x="409.119163" y="167.965321" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_19">
+      
+      <g transform="translate(404.701663 181.096024) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_20">
+     
+     <g transform="translate(261.859961 194.64829) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineOI-6b" d="M 563 461  C 538 333 486 173 486 109  C 486 0 544 -64 749 -64  C 992 -64 992 224 1037 461  L 1274 1498  C 1325 1517 1370 1517 1414 1517  C 1466 1517 1510 1472 1542 1414  C 1658 1210 1728 883 1856 595  C 2067 134 2227 -64 2490 -64  C 2707 -64 2931 134 3136 493  C 3091 544 3066 576 2995 576  C 2867 390 2733 269 2662 269  C 2534 269 2496 378 2432 512  C 2253 864 2170 1114 2080 1293  C 1978 1491 1939 1581 1728 1638  L 1728 1664  L 2061 1958  C 2374 2240 2547 2355 2675 2355  C 2842 2355 2816 2266 3034 2266  C 3123 2266 3328 2387 3328 2586  C 3328 2765 3187 2810 3014 2810  C 2810 2810 2419 2566 1958 2157  L 1702 1933  C 1594 1843 1459 1741 1325 1741  L 1786 3731  C 1882 4147 1946 4403 1946 4403  C 1946 4448 1926 4467 1869 4467  C 1696 4403 1235 4320 973 4301  L 954 4147  C 954 4128 960 4115 986 4115  L 1184 4102  C 1267 4102 1318 4064 1318 3923  C 1318 3853 1306 3744 1274 3603  L 563 461  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineOI-64" d="M 2208 1242  C 1894 666 1530 230 1280 230  C 1075 230 1030 602 1030 960  C 1030 1638 1510 2579 2099 2579  C 2342 2579 2502 2246 2502 2022  C 2502 1875 2394 1581 2208 1242  z M 2208 742  L 2163 576  C 2125 422 2099 301 2099 224  C 2099 102 2144 -64 2362 -64  C 2758 -64 3014 192 3181 557  C 3142 608 3117 659 3034 659  C 2861 422 2739 320 2675 320  C 2656 320 2598 333 2598 410  C 2598 467 2637 646 2662 768  L 3341 3731  C 3437 4147 3501 4403 3501 4403  C 3501 4448 3482 4467 3424 4467  C 3251 4403 2790 4320 2528 4301  L 2509 4147  C 2509 4128 2515 4115 2541 4115  L 2739 4102  C 2822 4102 2874 4064 2874 3923  C 2874 3853 2854 3738 2829 3603  L 2592 2458  L 2586 2458  C 2509 2650 2323 2810 2080 2810  C 1395 2810 518 1862 518 858  C 518 506 608 -64 1171 -64  C 1504 -64 1805 192 2189 755  L 2208 742  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-44" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(70.099991 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(97.199982 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(176.199966 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(220.899963 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(275.09996 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(314.099945 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(341.199936 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(391.59993 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(445.799927 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(472.199921 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(516.899918 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(555.899902 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(594.899887 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-77" transform="translate(619.899872 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(694.599854 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-76" transform="translate(740.29985 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(789.999847 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(834.699844 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-75" transform="translate(888.899841 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(941.999832 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-62" transform="translate(1020.999817 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(1070.299805 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(1114.999802 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(1152.199799 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(1177.199783 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-6b" transform="translate(1202.199768 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-64" transform="translate(1250.799759 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-matplotlib.axis_4">
+    <g id="tut_shoaling_capillary-ytick_6">
+     <g id="tut_shoaling_capillary-line2d_21">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="246.495134" y="149.115843" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_21">
+      
+      <g transform="translate(229.070134 152.431195) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_7">
+     <g id="tut_shoaling_capillary-line2d_22">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="246.495134" y="122.188018" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_22">
+      
+      <g transform="translate(229.070134 125.50337) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_8">
+     <g id="tut_shoaling_capillary-line2d_23">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="246.495134" y="95.260193" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_23">
+      
+      <g transform="translate(229.070134 98.575544) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-ytick_9">
+     <g id="tut_shoaling_capillary-line2d_24">
+      <g>
+       <use xlink:href="#tut_shoaling_capillary-meaec7120b1" x="246.495134" y="68.332367" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_shoaling_capillary-text_24">
+      
+      <g transform="translate(229.070134 71.647719) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-32" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_25">
+     
+     <g transform="translate(221.920134 170.655497) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineOI-63" d="M 1338 -64  C 1798 -64 2214 262 2522 691  C 2502 755 2438 800 2381 800  C 2131 518 1875 314 1536 314  C 1427 314 1306 339 1216 461  C 1120 582 1056 704 1056 1094  C 1056 2048 1504 2611 1997 2611  C 2086 2611 2266 2579 2266 2368  C 2266 2330 2253 2278 2234 2246  C 2214 2214 2202 2150 2202 2112  C 2202 2010 2266 1907 2374 1907  C 2547 1907 2707 2035 2707 2195  C 2707 2445 2682 2810 1990 2810  C 1734 2810 1318 2637 1056 2355  C 742 2022 531 1523 531 954  C 531 736 570 448 723 243  C 851 58 1075 -64 1338 -64  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-LinLibertineOI-67" d="M 1030 -19  C 1146 -45 1594 -186 1805 -282  C 2163 -448 2317 -589 2317 -813  C 2317 -1056 2099 -1312 1536 -1312  C 819 -1312 474 -1075 474 -723  C 474 -416 870 -134 1030 -19  z M 2656 1862  C 2656 2035 2618 2266 2528 2394  C 2624 2483 2784 2554 2829 2554  C 2886 2554 2906 2522 2925 2490  C 2957 2438 2995 2381 3104 2381  C 3219 2381 3302 2470 3302 2592  C 3302 2707 3200 2810 3053 2810  C 2886 2810 2643 2746 2419 2541  C 2278 2707 2074 2810 1792 2810  C 1075 2810 794 2323 794 1811  C 794 1530 915 1261 1088 1056  C 928 890 742 582 742 358  C 742 294 742 147 909 51  C 570 -134 45 -486 45 -870  C 45 -1389 755 -1523 1274 -1523  C 2150 -1523 2733 -1274 2733 -640  C 2733 -224 2426 -13 2080 90  C 1568 243 1101 256 1101 563  C 1101 691 1190 845 1248 954  C 1350 890 1504 845 1683 845  C 2240 845 2656 1229 2656 1862  z M 2182 1862  C 2182 1466 2099 1037 1715 1037  C 1325 1037 1267 1498 1267 1805  C 1267 2266 1344 2618 1766 2618  C 2042 2618 2182 2298 2182 1862  z " transform="scale(0.015625)" />
+       <path id="tut_shoaling_capillary-STIXGeneral-Regular-221a" d="M 6163 6227  L 3104 -1658  L 2899 -1658  L 1606 1734  Q 1466 2112 1210 2112  Q 1011 2112 794 1914  L 717 2042  L 1715 2835  L 1837 2835  L 3142 -595  L 3168 -595  L 5818 6227  L 6163 6227  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-53" transform="translate(0 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(48.499985 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(91.299973 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(136.999969 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(163.399963 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-64" transform="translate(208.09996 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(258.699951 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-67" transform="translate(283.699936 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(333.699921 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(370.899918 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-75" transform="translate(421.299911 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(474.399902 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(526.299896 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(551.299881 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(590.299866 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(642.19986 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(686.899857 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-64" transform="translate(731.599854 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(782.199844 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(807.199829 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-63" transform="translate(832.199814 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-67" transform="translate(871.099808 -12.46875) scale(0.7)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2f" transform="translate(906.685118 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-STIXGeneral-Regular-221a" transform="translate(938.985106 0.703125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-67" transform="translate(1044.285094 0.953125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-64" transform="translate(1091.985091 0.953125)" />
+      <path d="M 1031.785094 91.5  L 1031.785094 97.75  L 1153.385085 97.75  L 1153.385085 91.5  L 1031.785094 91.5  z " />
+     </g>
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_25">
+    <path d="M 246.495134 122.359776  L 258.39013 122.626183  L 266.786598 123.03297  L 273.083949 123.564346  L 277.981889 124.190596  L 282.180123 124.937305  L 285.678651 125.752774  L 289.177179 126.786475  L 292.675708 128.08142  L 295.47453 129.33382  L 298.273353 130.79871  L 301.072176 132.488431  L 303.870998 134.405809  L 307.369527 137.105402  L 310.868055 140.087018  L 317.165406 145.825886  L 322.063346 150.175104  L 325.561874 152.986244  L 328.360697 154.984111  L 331.159519 156.736612  L 333.958342 158.248053  L 336.757165 159.541288  L 340.255693 160.903463  L 344.453927 162.260959  L 349.351867 163.594743  L 355.649218 165.068511  L 363.34598 166.620643  L 371.742448 168.063501  L 380.838622 169.378365  L 390.634501 170.553153  L 401.130086 171.583086  L 413.025082 172.518821  L 413.724788 172.567302  L 413.724788 172.567302  " clip-path="url(#tut_shoaling_capillary-pbeaba9893c)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <g clip-path="url(#tut_shoaling_capillary-pbeaba9893c)">
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="246.495134" y="122.359776" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="267.486304" y="123.080255" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="288.477474" y="126.560228" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="309.468644" y="138.865932" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="330.459814" y="156.32162" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="351.450984" y="164.110555" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="372.442154" y="168.173261" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="393.433324" y="170.849046" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_26">
+    <path d="M 246.495134 122.358241  L 258.39013 122.622256  L 266.786598 123.025369  L 273.083949 123.551903  L 277.981889 124.17238  L 282.180123 124.912111  L 285.678651 125.719834  L 289.177179 126.74352  L 292.675708 128.025584  L 295.47453 129.265143  L 298.273353 130.71449  L 301.072176 132.385497  L 303.870998 134.280479  L 307.369527 136.946047  L 311.567761 140.498559  L 323.462757 150.89651  L 326.26158 152.987973  L 329.060402 154.832778  L 331.859225 156.415501  L 334.658048 157.742688  L 337.45687 158.837292  L 340.955399 159.927181  L 344.453927 160.767009  L 348.652161 161.514946  L 352.850395 162.025652  L 357.048629 162.314132  L 361.246863 162.373725  L 365.445097 162.189065  L 369.643331 161.744398  L 373.141859 161.167018  L 376.640388 160.399014  L 380.838622 159.22949  L 385.036856 157.80172  L 389.23509 156.134704  L 393.433324 154.249158  L 398.331263 151.796078  L 403.229203 149.08472  L 408.127142 146.115513  L 413.025082 142.874938  L 413.724788 142.388537  L 413.724788 142.388537  " clip-path="url(#tut_shoaling_capillary-pbeaba9893c)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <g clip-path="url(#tut_shoaling_capillary-pbeaba9893c)">
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="246.495134" y="122.358241" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="267.486304" y="123.072226" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="288.477474" y="126.519484" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="309.468644" y="138.682488" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="330.459814" y="155.656955" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="351.450984" y="161.880257" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="372.442154" y="161.297736" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="393.433324" y="154.249158" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-line2d_27">
+    <path d="M 246.495134 122.187896  L 289.876885 122.082839  L 297.573647 121.862684  L 302.471587 121.54064  L 306.669821 121.049946  L 310.168349 120.406442  L 312.967172 119.679826  L 315.765995 118.713185  L 318.564817 117.455986  L 320.663934 116.292493  L 322.763051 114.918441  L 324.862168 113.317216  L 326.961285 111.475611  L 329.060402 109.384476  L 331.159519 107.039089  L 333.958342 103.516636  L 336.757165 99.553121  L 339.555987 95.16974  L 342.35481 90.393603  L 345.853338 83.912981  L 349.351867 76.904876  L 352.850395 69.391382  L 356.348923 61.370682  L 359.847452 52.820822  L 363.34598 43.706113  L 366.844508 33.982607  L 370.343037 23.601274  L 373.841565 12.509327  L 377.340093 0.650572  L 377.807868 -1  L 377.807868 -1  " clip-path="url(#tut_shoaling_capillary-pbeaba9893c)" fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <g clip-path="url(#tut_shoaling_capillary-pbeaba9893c)">
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="246.495134" y="122.187896" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="267.486304" y="122.184683" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="288.477474" y="122.102762" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="309.468644" y="120.55632" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="330.459814" y="107.849239" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="351.450984" y="72.457028" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="372.442154" y="17.0349" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="377.025457" y="-1" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-patch_6">
+    <path d="M 246.495134 167.965321  L 246.495134 52.175672  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_shoaling_capillary-patch_7">
+    <path d="M 246.495134 167.965321  L 413.724788 167.965321  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_shoaling_capillary-text_26">
+    
+    <g transform="translate(246.495134 46.175672) scale(0.092 -0.092)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_shoaling_capillary-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+      <path id="tut_shoaling_capillary-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-44" transform="translate(158.899933 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(228.999924 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(256.099915 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(335.099899 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(379.799896 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(433.999893 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(472.999878 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(500.099869 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(550.499863 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(604.69986 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(631.099854 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(675.79985 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(714.799835 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(753.79982 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-42" transform="translate(778.799805 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(837.599792 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(887.999786 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-64" transform="translate(942.199783 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2d" transform="translate(992.799774 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6e" transform="translate(1026.599762 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-75" transform="translate(1080.799759 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(1133.89975 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-62" transform="translate(1212.899734 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(1262.199722 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(1306.899719 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(1344.099716 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(1369.099701 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6f" transform="translate(1411.899689 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(1462.299683 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(1488.699677 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(1515.09967 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(1560.799667 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(1612.699661 0)" />
+     <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(1651.699646 0)" />
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-legend_2">
+    <g id="tut_shoaling_capillary-line2d_28">
+     <path d="M 229.998367 22.574187  L 239.118367 22.574187  L 248.238367 22.574187  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-m1c6c58fb5b" x="239.118367" y="22.574187" fill="#ffffff" stroke="#17365d" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_27">
+     
+     <g transform="translate(252.798367 25.234187) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_shoaling_capillary-LinLibertineOI-42" d="M 1856 3648  C 1894 3859 1907 3923 2445 3923  C 2746 3923 3104 3776 3104 3302  C 3104 3232 3098 3155 3085 3078  C 2976 2534 2566 2342 2054 2342  L 1600 2342  L 1856 3648  z M 1562 2125  L 1984 2125  C 2701 2125 3002 1754 3002 1286  C 3002 1210 2995 1133 2982 1056  C 2886 589 2630 205 1696 205  C 1331 205 1229 262 1229 410  C 1229 435 1235 461 1242 499  L 1562 2125  z M 128 122  L 102 0  L 115 -13  C 403 -6 653 0 896 0  C 1139 0 1222 -13 1773 -13  C 2995 -13 3443 627 3552 1178  C 3565 1261 3571 1338 3571 1408  C 3571 1882 3270 2163 2835 2304  L 2835 2317  C 3174 2477 3507 2810 3571 3155  C 3584 3226 3590 3309 3590 3386  C 3590 3763 3379 4141 2445 4141  C 2227 4141 1946 4128 1696 4128  C 1459 4128 1210 4134 922 4141  L 902 4128  L 877 4000  C 877 3974 883 3955 915 3955  L 1094 3942  C 1299 3923 1376 3904 1376 3782  C 1376 3750 1370 3718 1363 3674  L 736 454  C 691 230 627 205 365 186  L 179 173  C 147 173 134 154 128 122  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-42" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(71.359995 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(142.019977 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(188.519962 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(213.519946 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-67" transform="translate(243.319934 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(293.319919 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(330.519916 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-76" transform="translate(376.219913 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(425.91991 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-74" transform="translate(453.019901 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-79" transform="translate(484.619891 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(536.119876 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-line2d_29">
+     <path d="M 229.998367 32.378187  L 239.118367 32.378187  L 248.238367 32.378187  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-m7d0da90d93" x="239.118367" y="32.378187" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_28">
+     
+     <g transform="translate(252.798367 35.038187) scale(0.076 -0.076)" fill="#1c1c1c">
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-42" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(71.359995 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(142.019977 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2e" transform="translate(188.519962 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(210.519946 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-30" transform="translate(257.019931 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-32" transform="translate(303.519916 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-39" transform="translate(350.019901 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-37" transform="translate(396.519885 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(443.01987 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(468.019855 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-35" transform="translate(497.819843 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(544.319827 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(569.319812 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(612.1198 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(691.119785 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-77" transform="translate(716.119769 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(790.819751 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-74" transform="translate(836.519748 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(868.119739 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(912.819736 0.203125)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(950.019733 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-line2d_30">
+     <path d="M 333.358367 22.574187  L 342.478367 22.574187  L 351.598367 22.574187  " fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-m418ec28c55" x="342.478367" y="22.574187" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_29">
+     
+     <g transform="translate(356.158367 25.234187) scale(0.076 -0.076)" fill="#1c1c1c">
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineOI-42" transform="translate(0 0.296875)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(71.359995 0.296875)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" transform="translate(142.019977 0.296875)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-2f" transform="translate(188.519962 0.296875)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-33" transform="translate(220.819949 0.296875)" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-PathCollection_2">
+     <defs>
+      <path id="tut_shoaling_capillary-mec994d3276" d="M 0 3.24037  C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288  C 2.898944 1.683631 3.24037 0.859356 3.24037 0  C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288  C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037  C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288  C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0  C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288  C -1.683631 2.898944 -0.859356 3.24037 0 3.24037  z " stroke-width="1.4" />
+     </defs>
+     <g>
+      <use xlink:href="#tut_shoaling_capillary-mec994d3276" x="342.478367" y="33.058625" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.4" />
+     </g>
+    </g>
+    <g id="tut_shoaling_capillary-text_30">
+     
+     <g transform="translate(356.158367 35.053625) scale(0.076 -0.076)" fill="#1c1c1c">
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-31" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(46.499985 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(71.499969 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6d" transform="translate(114.299957 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(193.299942 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-72" transform="translate(218.299927 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-69" transform="translate(255.499924 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(282.599915 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-70" transform="translate(334.499908 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(386.399902 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(412.799896 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(457.499893 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-28" transform="translate(482.499878 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-53" transform="translate(512.299866 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-49" transform="translate(560.79985 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(590.499847 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-3d" transform="translate(615.499832 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-20" transform="translate(670.499817 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-73" transform="translate(695.499802 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-63" transform="translate(734.499786 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-61" transform="translate(777.299774 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-6c" transform="translate(822.999771 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-65" transform="translate(849.399765 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-64" transform="translate(894.099762 0)" />
+      <use xlink:href="#tut_shoaling_capillary-LinLibertineO-29" transform="translate(944.699753 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_shoaling_capillary-PathCollection_3">
+    <g clip-path="url(#tut_shoaling_capillary-pbeaba9893c)">
+     <use xlink:href="#tut_shoaling_capillary-mec994d3276" x="397.380175" y="152.292904" fill="#ffffff" stroke="#8e2a3f" stroke-width="1.4" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_shoaling_capillary-p26b960050a">
+   <rect x="37.77" y="52.175672" width="167.229654" height="115.789649" />
+  </clipPath>
+  <clipPath id="tut_shoaling_capillary-pbeaba9893c">
+   <rect x="246.495134" y="52.175672" width="167.229654" height="115.789649" />
+  </clipPath>
+ </defs>
+</svg>

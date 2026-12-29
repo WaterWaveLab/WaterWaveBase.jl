@@ -19,3 +19,4 @@ measure:
 	$(MAKE) figures
 figures:
 	$(PYTHON) -B docs/plots/draw.py
+	$(PYTHON) -B docs/plots/draw_tutorials.py

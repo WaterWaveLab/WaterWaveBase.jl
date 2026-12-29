@@ -21,6 +21,8 @@ Build a `Float32` [`PeriodicBoxDomain`](@ref) and default [`PrecisionPolicy`](@r
 
 [tut_precision-2](@example)
 
+[Animated steepening of a periodic analytic wave as the decay parameter falls from 0.25 to 0.035: once the shaded upper-third spectral tail crosses 1 per cent, automatic escalation promotes Float32 to Float64 without mutating the original domain.](@animation:tut_precision_anim)
+
 ## Step 3: Cross the conditioning cliff and jump two rungs
 
 Solve the ill-conditioned `2 × 2` system `[1 1; 1 1 + δ] x = [4/3, 4/3 + δ/3]` (exact solution `(1, 1/3)`, `κ ≈ 4 / δ`) across `δ = 10⁻², 10⁻⁴, 10⁻⁶` in `Float32` and `Float64`. Single precision holds at `κ = 400`, breaches `10⁻⁴` at `κ = 4 × 10⁴`, and loses over 3 per cent at `κ = 4 × 10⁶`, tracked cleanly by [`conditioning_error_bound`](@ref). At `κ = 10¹³`, [`required_precision_bits`](@ref) returns `58` and [`assess_precision`](@ref) jumps directly from `Float32` to `BigFloat` in one step.
@@ -34,6 +36,8 @@ Solve the ill-conditioned `2 × 2` system `[1 1; 1 1 + δ] x = [4/3, 4/3 + δ/3]
 Extend `WaterWaveBase.escalate_precision(problem, state, T)` on a minimal solver pair and drive it through calm, steep and ill-conditioned stages (`Float32 → Float64 → BigFloat`), confirming that `mode = :warn` returns `:warn` without promoting. See [ladder-termination](@manual) for the finite-termination guarantee.
 
 [tut_precision-4](@example)
+
+[Left: required significand bits against condition number showing the Float32 and Float64 ceilings and the 58-bit jump at condition number 10¹³. Right: active scalar precision across calm, steep, and ill-conditioned stages comparing automatic escalation, warning-only mode, and a GPU-only ladder.](@drawing:tut_precision_ladder)
 
 ## Step 5: Boundary check and real-simulation checklist
 
