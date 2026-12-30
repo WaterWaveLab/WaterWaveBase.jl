@@ -393,6 +393,7 @@ end
     include("operators.jl")
     include("checkpointing.jl")
     include("precision.jl")
+    include("breaking.jl")
     include("readers.jl")
     include("wave.jl")
     include("manual.jl")

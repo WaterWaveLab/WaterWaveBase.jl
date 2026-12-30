@@ -32,6 +32,14 @@ domain. Use the outward unit normal for `normal_velocity`. On a graph,
 multiply that velocity by `√(1 + |∇η|²)` for `dirichlet_neumann`. Test a
 nonzero slope and a nonzero mean so a change of convention is visible.
 
+Query `breaking_model(problem)` and `breaking_criterion(problem)` before
+testing onset. Both return `nothing` by default. Use `breaking_onset` with
+matched field axes and read the named `breaking` flag or mask. Supply the
+tracked crest speed, total depth for a rate test and still-water depth for
+an equivalent slope. A solver that subtypes `AbstractBreakingModel` owns
+the event age and dissipation. See the [breaking guide](docs/src/breaking.md)
+for units, equality rules and sources.
+
 Declare continuous and discrete symmetries with `symmetries`, apply them
 non-mutatingly with `apply_symmetry` (translation convention
 `(g(s) u)(x) = u(x − s)`, generator `−∂_x u`), and return Lie tangents from
@@ -45,15 +53,17 @@ unstructured or nested multi-block mesh interchange, and `PrecisionPolicy`,
 `required_precision_bits`, `spectral_tail_ratio` and `escalate_precision` for
 automatic mixed-precision monitoring and promotion.
 
-Four standalone assertion-checked tutorials live in `docs/examples/tut_*.jl`
+Five standalone assertion-checked tutorials live in `docs/examples/tut_*.jl`
 (runnable via `make tutorials`, with synchronized pages `tutorial-shoaling`,
-`tutorial-regime`, `tutorial-solver` and `tutorial-precision`): shoaling,
+`tutorial-regime`, `tutorial-solver`, `tutorial-precision` and `tutorial-breaking`): shoaling,
 dispersion inversion and nondimensional scaling (`tut_shoaling.jl`); broadband
 Pierson–Moskowitz regime selection and custom dispersion guards
 (`tut_regime.jl`); wiring a complex envelope solver with symmetries, exact real
 adjoints, Taylor-jet polarization, binomial checkpointing and export schemas
 (`tut_solver.jl`); and `Float32` widened accumulation with automatic
-precision escalation (`tut_precision.jl`).
+precision escalation (`tut_precision.jl`). The fifth tutorial follows a
+shoaling front and compares three interchangeable detectors in
+`tut_breaking.jl`. Regenerate its CSV, figures and animation with `make measure`.
 
 # Changing the library
 

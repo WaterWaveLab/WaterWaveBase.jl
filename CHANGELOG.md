@@ -2,6 +2,15 @@
 
 # Changelog
 
+## 0.1.3
+
+Add three wave-breaking criteria for a tracked crest, a shallow front and a
+breaking zone. The new queries separate onset from solver-owned dissipation.
+The [worked example](docs/examples/breaking.jl) and [manual chapter](docs/manual/breaking.typ)
+show which tests count equality and how to track an ageing front.
+The [fifth tutorial](docs/src/tutorial-breaking.md) follows a wave up a beach
+with two illustrations, a looping animation and four matching snapshots in the manual.
+
 ## 0.1.2
 
 - Add five new static SVG illustrations (`tut_shoaling_schematic`, `tut_shoaling_capillary`, `tut_regime_surfaces`, `tut_solver_symmetries`, and `tut_precision_ladder`) across all four tutorials (`tutorial-shoaling`, `tutorial-regime`, `tutorial-solver`, and `tutorial-precision`).

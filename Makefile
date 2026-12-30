@@ -7,7 +7,7 @@ export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
-PAGES = index tutorial-shoaling tutorial-regime tutorial-solver tutorial-precision surface waves models units solver adjoint precision problems domains fields interface operators
+PAGES = index tutorial-shoaling tutorial-regime tutorial-solver tutorial-precision tutorial-breaking surface waves models units solver adjoint precision breaking problems domains fields interface operators
 .NOTPARALLEL:
 .PHONY: docs check measure figures tutorials
 docs check:

@@ -730,6 +730,166 @@ def tut_precision_anim():
          "Four stages of spectral steepening as decay parameter alpha drops from 0.25 to 0.04: once the shaded upper-third modal energy exceeds 1 per cent, automatic escalation promotes the domain from Float32 to Float64.")
 
 
+# Tutorial 5. Read the same fixed-gauge rates and flags as the Julia examples.
+
+def breaking_figure(fig, key, description):
+    problems = hs.check_overlaps(fig)
+    if problems:
+        raise ValueError((key, problems))
+    save(fig, key, description)
+    svg = docs / "figures" / (key + ".svg")
+    svg.write_text("".join(s for s in svg.read_text().splitlines(keepends=True) if s.strip()))
+
+
+def tut_breaking(r):
+    fig, (a, b) = plt.subplots(1, 2, figsize=(hs.WIDTH, 2.83), layout="constrained")
+    time = np.arange(-6, 1) / 4
+    a.axhspan(0.85, 0.86, color=hs.SAND)
+    curve(a, 0, time, 4 / (4 - 0.65 * time), "Crest ratio", 1)
+    a.axhline(0.855, color=hs.WINE, ls="--", lw=1.1, label="Limit")
+    a.set(xlim=(-1.56, 0.06), ylim=(0.78, 1.02), xlabel="Time from equality  (s)",
+          ylabel=r"Flux ratio  $B_x$", xticks=[-1.5, -1, -0.5, 0],
+          yticks=[0.8, 0.855, 0.925, 1])
+    curve(b, 0, r["t"], r["rate"], "Rise", 20)
+    curve(b, 1, r["t"], r["bci"], "BCI +0.6", 20)
+    curve(b, 2, r["t"], r["undertow_bci"], "BCI −0.6", 20)
+    b.set(xlim=(-0.08, 4.08), ylim=(0.55, 3.62), xlabel="Beach time  (s)",
+          ylabel="Rate or BCI  (m/s)", xticks=[0, 1, 2, 3, 4], yticks=[1, 2, 3])
+    for ax, n in ((a, 2), (b, 3)):
+        ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=n,
+                  fontsize=8.2, handlelength=1.65, columnspacing=0.9, handletextpad=0.45)
+    breaking_figure(fig, "tut_breaking",
+                    "A sampled crest first crosses the flux threshold one second before "
+                    "speed equality. On the beach the rise crosses the BCI for a following "
+                    "current and stays below the BCI for an opposing current.")
+
+
+def tut_breaking_criteria(r):
+    t = r["t"]
+    fig, (a, b) = plt.subplots(1, 2, figsize=(hs.WIDTH, 2.85), layout="constrained")
+    curve(a, 0, t, r["rate"] / np.sqrt(r["g"] * r["H"]), "Scaled rise", 20)
+    curve(a, 1, t, r["gamma"], r"Limit $\gamma$", 20)
+    a.set(ylim=(0.08, 0.72), yticks=[0.15, 0.4, 0.65],
+          ylabel=r"Rate / $\sqrt{gH}$")
+    a.legend(loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=2,
+             columnspacing=1.1, fontsize=8.2)
+    labels = ("Slope", "Rate", "Crest", "BCI")
+    for k, name in enumerate(("slope", "rate", "crest", "bci")):
+        flag = r[name + "_flag"].astype(bool)
+        i = np.flatnonzero(flag)[0]
+        if not flag[i:].all():
+            raise ValueError(f"Non-contiguous active samples for {name}")
+        b.hlines(k, t[i], t[-1], color=hs.SERIES[k],
+                 linewidth=5, capstyle="butt")
+        b.plot(t[i], k, marker=hs.MARKERS[k], color=hs.SERIES[k],
+               markerfacecolor=hs.PAPER, ms=4.7, mew=1.15)
+        b.text(t[i] - 0.2, k, f"{t[i]:.2f}", fontsize=8.2, ha="right", va="center",
+               color=hs.INK)
+    b.set(ylim=(3.55, -0.55), yticks=range(4), yticklabels=labels)
+    b.set_title("First active sample  (s)", fontsize=9.1, pad=9)
+    for ax in (a, b):
+        ax.set(xlim=(-0.07, 4.1), xlabel="Beach time  (s)", xticks=[0, 1, 2, 3, 4])
+    breaking_figure(fig, "tut_breaking_criteria",
+                    "The slope starts the event at 1.55 s. The scaled rise meets the "
+                    "age-dependent threshold at 2.60 s. The crest and BCI tests first "
+                    "pass at 3.35 and 3.75 s in this prescribed record.")
+
+
+def beach_view(ax, row, compact=False):
+    # Differentiate eta = A exp(-q²/2) at fixed x. The front station q = 1
+    # moves with the wave. Insert it exactly in the drawing grid.
+    X, A, w = row["X"], row["A"], row["w"]
+    x = np.unique(np.r_[np.linspace(0, 18, 721), X, X + w])
+    q = (x - X) / w
+    eta = A * np.exp(-0.5 * q**2)
+    bed = x / 10 - 2.3
+    slope = eta * q / w
+    rate = eta * (0.1 / A + q * (row["c"] - 0.18 * q) / w)
+    mask = (q >= 0) & ((slope >= 0.35) |
+                       (rate >= row["gamma"] * np.sqrt(row["g"] * (eta - bed))))
+    station = np.searchsorted(x, X + w)
+    if (not np.allclose([rate[station], slope[station], eta[station] - bed[station]],
+                        [row["rate"], row["slope"], row["H"]], rtol=1e-12, atol=1e-14)
+            or mask[station] != bool(row["active"])):
+        raise ValueError(f"Wave and Julia record disagree at t = {row['t']}")
+    ax.set_facecolor(hs.PAPER)
+    ax.fill_between(x, -2.42, bed, color=hs.SAND)
+    ax.fill_between(x, bed, eta, color=hs.TEAL, alpha=0.13)
+    ax.plot(x, bed, color=hs.OCHRE, lw=1.1)
+    ax.plot(x, eta, color=hs.NAVY, lw=1.35)
+    ax.plot(x, np.where(mask, eta, np.nan), color=hs.WINE, lw=3.3)
+    ax.plot(X, A, "o", color=hs.NAVY, ms=3.8)
+    ax.plot(x[station], eta[station], "s", mfc=hs.PAPER, ms=4, mew=1.2,
+            color=hs.WINE if row["active"] else hs.SLATE)
+    ax.set(xlim=(0, 18), ylim=(-2.42, 0.95), xticks=[0, 6, 12, 18],
+           yticks=[-2, -1, 0] if not compact else [-2, 0])
+    ax.tick_params(labelsize=8)
+
+
+def tut_breaking_anim(r):
+    t = r["t"]
+    fig = plt.figure(figsize=(hs.WIDTH, 4.1), dpi=160, layout="none")
+    fig.patch.set_facecolor(hs.PAPER)
+    main = fig.add_axes([0.11, 0.55, 0.85, 0.35])
+    charts = [fig.add_axes([0.11 + 0.31*i, 0.125, 0.23, 0.21]) for i in range(3)]
+    series = ((r["Bx"], 0.855, (0.45, 1.07), [0.5, 0.855, 1], r"Crest  $B_x$"),
+              (r["rate"] / r["bci"], 1, (0.18, 1.2), [0.3, 0.6, 1], r"Rise  $\eta_t$/BCI"),
+              (r["gamma"], None, (0.07, 0.73), [0.15, 0.4, 0.65], r"Limit  $\gamma$"))
+    markers = []
+    for j, (ax, (values, threshold, limits, ticks, title)) in enumerate(zip(charts, series)):
+        ax.set_facecolor(hs.PAPER)
+        ax.set(xlim=(-0.1, 4.1), xticks=[0, 2, 4], ylim=limits, yticks=ticks)
+        ax.tick_params(labelsize=7.5, pad=2)
+        ax.set_xlabel("Time  (s)", fontsize=8.0, labelpad=1.2)
+        if threshold is not None:
+            ax.axhline(threshold, color=hs.WINE, ls="--", lw=0.9)
+        color = hs.NAVY if j < 2 else hs.TEAL
+        line, = ax.plot([], [], lw=1.45, color=color)
+        dot, = ax.plot([], [], "o", ms=4, color=color)
+        markers.append((line, dot, values, title))
+    frames = []
+    for i, row in enumerate(r):
+        main.clear()
+        beach_view(main, row)
+        main.set_ylabel("Height  (m)", fontsize=8.7)
+        main.set_xlabel("Shoreward distance  (m)", fontsize=8.6, labelpad=1.2)
+        main.set_title(f"Steepening front    {t[i]:.2f} s", loc="left", fontsize=10, pad=6)
+        state = "on" if row["active"] else "off"
+        main.set_title(f"Front mask  {state}", loc="right", fontsize=9.4, pad=6,
+                       color=hs.WINE if row["active"] else hs.SLATE)
+        for ax, (line, dot, values, title) in zip(charts, markers):
+            line.set_data(t[:i+1], values[:i+1])
+            dot.set_data([t[i]], [values[i]])
+            ax.set_title(f"{title}   {values[i]:.3f}", fontsize=8.2, pad=5)
+        problems = hs.check_overlaps(fig)
+        if problems:
+            raise ValueError((i, problems))
+        frames.append(fig_to_rgb(fig))
+    plt.close(fig)
+    save_gif(frames, docs / "figures" / "tut_breaking_anim.gif",
+             fps=12.5, end_hold_ms=800, max_colors=96, dither=False, preserve_background=True)
+
+    # Reuse the exact GIF states and drawing routine for the printed edition.
+    stages = (0, np.flatnonzero(r["slope_flag"])[0],
+              np.flatnonzero(r["rate_flag"])[0], len(t) - 1)
+    fig, axes = plt.subplots(2, 2, figsize=(hs.WIDTH, 3.64), layout="constrained",
+                             sharex=True, sharey=True)
+    for j, (ax, i) in enumerate(zip(axes.flat, stages)):
+        row = r[i]
+        beach_view(ax, row, compact=True)
+        ax.set_title(rf"Time {t[i]:.2f} s     $B_x$ {row['Bx']:.2f}     "
+                     rf"$\eta_t$/BCI {row['rate']/row['bci']:.2f}     $\gamma$ {row['gamma']:.2f}",
+                     fontsize=7.65, pad=4)
+        if j % 2 == 0:
+            ax.set_ylabel("Height  (m)", fontsize=8.1)
+        if j >= 2:
+            ax.set_xlabel("Distance  (m)", fontsize=8.1)
+    breaking_figure(fig, "tut_breaking_anim",
+                    "Four frames from the shoaling animation. A circle marks the crest "
+                    "and a square marks the steepest face. Wine marks active front cells "
+                    "as the wave steepens and its rate limit falls.")
+
+
 def main():
     tut_shoaling_schematic()
     tut_shoaling_capillary()
@@ -740,7 +900,11 @@ def main():
     tut_solver_anim()
     tut_precision_ladder()
     tut_precision_anim()
-    print("Generated 5 new static illustrations and 4 synchronized GIF/SVG animations for WaterWaveBase tutorials.")
+    record = np.genfromtxt(docs / "data/tut_breaking.csv", delimiter=",", names=True, skip_header=1)
+    tut_breaking(record)
+    tut_breaking_criteria(record)
+    tut_breaking_anim(record)
+    print("Generated 7 static illustrations and 5 synchronized GIF/SVG animations for WaterWaveBase tutorials.")
 
 
 if __name__ == "__main__":

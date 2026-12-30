@@ -14,6 +14,11 @@ k = 2π / 20
 
 In the Julia REPL, open `?group_speed` for the speed of a packet in metres per second. Open `?WaterWaveBase` for an overview.
 
+Use the [wave-breaking guide](https://waterwavelab.org/docs/WaterWaveBase/breaking.md)
+to choose a criterion, check the sign of the rise rate and attach a solver
+closure. The [worked example](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/breaking.jl)
+checks a slowing crest and an ageing front.
+
 ## Documentation
 
 - [Online documentation](https://waterwavelab.org/docs/WaterWaveBase/): Searchable HTML pages, plain-text Markdown twins, executable examples and [manual.pdf](https://waterwavelab.org/docs/WaterWaveBase/manual.pdf).
@@ -27,3 +32,4 @@ In the Julia REPL, open `?group_speed` for the speed of a packet in metres per s
 - [Tutorial 2: Regimes](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_regime.jl): Broadband Pierson–Moskowitz regime selection, custom BBM dispersion guard and bimodal seas.
 - [Tutorial 3: Solver and adjoint](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_solver.jl): Complex envelope solver with symmetries, exact real adjoint, Taylor jets, 4-slot checkpointing and export schemas.
 - [Tutorial 4: Mixed precision](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_precision.jl): Widened Float64 accumulators, spectral-tail escalation, conditioning cliffs and exhausted GPU ladders.
+- [Tutorial 5 on wave breaking](https://waterwavelab.org/docs/WaterWaveBase/tutorial-breaking.md) follows a rising front and swaps three detectors in one solver. The [Julia script](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBase.jl/main/docs/examples/tut_breaking.jl) runs all five steps.

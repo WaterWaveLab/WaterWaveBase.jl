@@ -11,7 +11,9 @@ WaterWaveBase.jl provides shared conventions, linear dispersion laws, regime gua
 - **Domains, invariants, symmetries and operators.** Domain validation, physical-constant defaults, solver capability checks, overturning guards, interchange schemas (`HDF5_SCHEMA`, `MULTIBLOCK_HDF5_SCHEMA`, `CF_NETCDF_SCHEMA`, `MESH_EXPORT_SCHEMA`, `VTU_SCHEMA`), continuous and discrete symmetry actions, and matrix-free `residual`, `jacobian_action`, `adjoint_action` and `taylor_jet` contracts are checked across scalar precisions (`test/runtests.jl`, `test/symmetries.jl`, `test/operators.jl`).
 - **Optimal binomial checkpointing.** Exact binomial capacities, Griewank–Walther repetition counts, write counts and materialized action schedules are verified against brute-force dynamic programming and discrete reverse-adjoint replay (`test/checkpointing.jl`).
 - **Mixed-precision escalation.** Higham normwise conditioning bounds, exact dyadic significand-bit counts (`required_precision_bits`), multi-threaded `BigFloat` thread safety, exact `spectral_tail_ratio` cutoffs, ladder termination and non-mutating `escalate_precision` promotion are checked across `Float16`, `Float32`, `Float64`, `MockDouble64` and `BigFloat` (`test/precision.jl`).
-- **Tutorials, manual and web-page parity.** All examples in docstrings, `README.md`, `llms.txt` and the four progressive tutorials (`docs/examples/tut_*.jl`) execute cleanly on Julia 1.10 and stable Julia, and `make check` verifies that every number, table, figure, example output, citation and cross-reference agrees between the PDF manual and the online pages (`test/readers.jl`, `test/manual.jl`).
+- **Tutorials, manual and web-page parity.** All examples in docstrings, `README.md`, `llms.txt` and the five progressive tutorials (`docs/examples/tut_*.jl`) execute cleanly on Julia 1.10 and stable Julia, and `make check` verifies that every number, table, figure, example output, citation and cross-reference agrees between the PDF manual and the online pages (`test/readers.jl`, `test/manual.jl`).
+
+The breaking tutorial also checks the fixed-gauge rise rate and slope against independent differences of the prescribed surface at six stations. The checks cover the first slope and rate flags, the event clock and the masks for opposing currents.
 
 ## Running the verification suite
 
@@ -21,7 +23,7 @@ Run all unit tests, docstring checks and example checks from the repository root
 julia --startup-file=no --project=. -e 'using Pkg; Pkg.test()'
 ```
 
-Run the four standalone tutorials directly:
+Run the five standalone tutorials with the following command.
 
 ```sh
 make tutorials

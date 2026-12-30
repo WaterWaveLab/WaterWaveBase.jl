@@ -65,3 +65,17 @@ function Base.show(io::IO, v::PrecisionVerdict)
     !isempty(v.reasons) && print(io, ", reasons=", v.reasons)
     print(io, ")")
 end
+
+function Base.show(io::IO, c::BarthelemyBannerCriterion{T}) where T
+    print(io, "BarthelemyBannerCriterion(", T, "; threshold=", c.threshold, ")")
+end
+
+function Base.show(io::IO, c::DAlessandroCriterion{T}) where T
+    print(io, "DAlessandroCriterion(", T, "; ctfn=", c.ctfn, ")")
+end
+
+function Base.show(io::IO, c::KazoleaRicchiutoCriterion{T}) where T
+    print(io, "KazoleaRicchiutoCriterion(", T, "; slope_onset=", c.slope_onset,
+          ", rate_onset=", c.rate_onset, ", rate_final=", c.rate_final,
+          ", duration_factor=", c.duration_factor, ", froude_onset=", c.froude_onset, ")")
+end

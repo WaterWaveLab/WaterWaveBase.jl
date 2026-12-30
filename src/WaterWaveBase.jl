@@ -84,6 +84,10 @@ export unit_roundoff, accumulator_precision, conditioning_error_bound, required_
 export spectral_tail_ratio
 export PrecisionPolicy, PrecisionVerdict, assess_precision, escalate_precision
 
+export AbstractBreakingCriterion, AbstractBreakingModel
+export BarthelemyBannerCriterion, DAlessandroCriterion, KazoleaRicchiutoCriterion
+export breaking_model, breaking_criterion, breaking_onset, zone_froude
+
 include("conventions.jl")
 include("regime.jl")
 include("traits.jl")
@@ -92,6 +96,7 @@ include("symmetries.jl")
 include("operators.jl")
 include("checkpointing.jl")
 include("precision.jl")
+include("breaking.jl")
 include("interchange.jl")
 include("show.jl")
 

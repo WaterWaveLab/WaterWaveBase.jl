@@ -6,13 +6,13 @@
 
   WaterWaveBase gives the libraries of WaterWaveLab a common language for a wave. The elevation, potential, time and Fourier coefficients have the same meaning on both sides of a calculation. Each solver may represent the field below the surface in its own way.
 
-  This book begins with a test at one gauge. It derives the equations on the surface and the balances that check a transfer, finds the speeds of crests and packets from shallow to deep water, measures the accuracy of their computation, says which simpler model fits a given wave and proves what each of these models keeps constant. A standing wave introduces the solver interface and the file layouts, including unstructured and multi-block meshes. The closing chapters fix the shared contracts for continuous and discrete symmetries, matrix-free tangents, adjoints and Taylor jets, optimal binomial checkpointing, and automatic mixed-precision escalation, followed by four step-by-step tutorials that put the entire library to work.
+  This book begins with a test at one gauge. It derives the equations on the surface and the balances that check a transfer, finds the speeds of crests and packets from shallow to deep water, measures the accuracy of their computation, says which simpler model fits a given wave and proves what each of these models keeps constant. A standing wave introduces the solver interface and the file layouts, including unstructured and multi-block meshes. The closing chapters fix the shared contracts for continuous and discrete symmetries, matrix-free tangents, adjoints and Taylor jets, optimal binomial checkpointing, automatic mixed-precision escalation and wave-breaking onset. Five tutorials put these tools to work.
 
   #v(3mm)
   #drawing("geometry",placement:none,width:97%,caption:[A vertical section through the wave. Elevation is signed. Depth is measured down from still water to the bed. Where a crest passes, the total depth exceeds the still-water depth.]) <fig-geometry>
 ],guide:[
   #v(5mm)
-  *Reading paths.* To exchange a field, begin at @first and check @fourier. For a travel time, use @linear and @scales. To choose a model, look at @fig-limits and read its entry in @models. To add a solver, run the program in @solver, see @advanced for symmetries, linearisations and adjoint checkpointing, see @precision for mixed-precision escalation and conditioning bounds, follow the four hands-on workflows in @tutorials (@tutorial-shoaling, @tutorial-regime, @tutorial-solver and @tutorial-precision), and consult @names. The web pages give an executable example for each public name.
+  *Reading paths.* To exchange a field, begin at @first and check @fourier. For a travel time, use @linear and @scales. To choose a model, look at @fig-limits and read its entry in @models. To add a solver, run the program in @solver. See @advanced for symmetries, linearisations and adjoint checkpointing, @precision for precision and conditioning, and @breaking for onset criteria and dissipation. The five workflows in @tutorials (@tutorial-shoaling, @tutorial-regime, @tutorial-solver, @tutorial-precision and @tutorial-breaking) use the names listed in @names. The web pages give an executable example for each public name.
 ])
 
 = Which way does the crest go? <first>
@@ -41,6 +41,7 @@ Send the time and its unit, the coordinate origin and directions, the vertical d
 #include "solver.typ"
 #include "advanced.typ"
 #include "precision.typ"
+#include "breaking.typ"
 #include "tutorials.typ"
 #pagebreak()
 = Public names and sources <names>

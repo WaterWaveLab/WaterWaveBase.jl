@@ -69,6 +69,25 @@ It equals `∂η/∂t = w − u⋅∇η`, or `√(1 + |∇η|²)` times the norm
 At a slope of three quarters, a normal velocity of 1 m/s therefore raises
 the graph at 1.25 m/s.
 
+## When does a crest start breaking?
+
+Measure the horizontal water velocity and track the crest in the same
+frame. At a water speed of 0.8 m/s, slowing the crest from 1 to 0.9 m/s
+moves the flux ratio across the threshold of
+[Barthelemy et al. (2018)](https://doi.org/10.1017/jfm.2018.93).
+
+```julia
+using WaterWaveBase
+
+flags = breaking_onset(BarthelemyBannerCriterion(), 0.8, [1.0, 0.9])
+@assert flags.breaking == [false, true]
+flags.margin
+```
+
+The [breaking guide](https://waterwavelab.org/docs/WaterWaveBase/breaking.html)
+shows how to use a rise rate or a slope when crest speeds are unavailable.
+A solver supplies the dissipation through `breaking_model(problem)`.
+
 ## Symmetries, linearisations and binomial checkpointing
 
 Solvers that support continuation, stability analysis, periodic orbits or
@@ -119,12 +138,14 @@ Browse the searchable web pages and plain-text mirror at
 [waterwavelab.org/docs/WaterWaveBase](https://waterwavelab.org/docs/WaterWaveBase/),
 read the full mathematical manual ([manual.pdf](https://waterwavelab.org/docs/WaterWaveBase/manual.pdf))
 or inspect its Typst source in [docs/manual/manual.typ](docs/manual/manual.typ).
-Four self-contained, assertion-checked tutorials live in
+Five self-contained, assertion-checked tutorials live in
 [docs/examples/tut_shoaling.jl](docs/examples/tut_shoaling.jl),
 [docs/examples/tut_regime.jl](docs/examples/tut_regime.jl),
-[docs/examples/tut_solver.jl](docs/examples/tut_solver.jl) and
-[docs/examples/tut_precision.jl](docs/examples/tut_precision.jl) (run all four with
-`make tutorials`). See [docs/README.md](docs/README.md) to build the manual
+[docs/examples/tut_solver.jl](docs/examples/tut_solver.jl),
+[docs/examples/tut_precision.jl](docs/examples/tut_precision.jl) and
+[docs/examples/tut_breaking.jl](docs/examples/tut_breaking.jl).
+Run all five with `make tutorials`. The [animated breaking tutorial](https://waterwavelab.org/docs/WaterWaveBase/tutorial-breaking.html) shows when each detector first flags the same shoaling wave.
+See [docs/README.md](docs/README.md) to build the manual
 and regenerate measurements, [docs/agent/SKILL.md](docs/agent/SKILL.md) for
 the compact AI-agent guide, [VALIDATION.md](VALIDATION.md) for verification
 coverage, [CITATION.cff](CITATION.cff) to cite the library and

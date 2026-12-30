@@ -357,7 +357,38 @@ def tut_precision():
     b.legend(loc='lower center',bbox_to_anchor=(.5,1.01),ncol=2,fontsize=8.0)
     save(f,'tut_precision','Left panel, relative error of summing Float32 wave energies over up to one million grid points in Float32 versus a widened Float64 accumulator. Right panel, measured forward error of an ill-conditioned 2 by 2 linear solve in Float32 and Float64 compared against the Higham bound and the escalation cliffs at condition numbers 839 and 4.5e11.')
 
+def breaking():
+    data = np.loadtxt(docs/'data/breaking.csv', delimiter=',', skiprows=2)
+    c, index, threshold, age, limit, rate = data.T
+    fig, (left, right) = plt.subplots(1, 2, figsize=(hs.WIDTH, 2.65),
+                                     layout='constrained')
+    left.axhspan(0.85, 0.86, color=hs.SAND, zorder=0)
+    curve(left, 0, c, index, 'Crest index', [20, 40])
+    curve(left, 1, c, threshold, 'Limit', [])
+    left.set(xlabel='Crest speed  $c$', ylabel='Flux ratio  $B_x$',
+             xlim=(0.79, 1.11), ylim=(0.69, 1.04), xticks=[0.8, 0.9, 1, 1.1],
+             yticks=[0.7, 0.8, 0.855, 0.95, 1])
+    curve(right, 0, age, rate, 'Rise rate', [0, 25, 50])
+    curve(right, 1, age, limit, 'Limit', [0, 25, 50])
+    right.set(xlabel=r'Front age  $a\sqrt{g/H}$', ylabel=r'Rate / $\sqrt{gH}$',
+              xlim=(-0.25, 6.25), ylim=(0.08, 0.72), xticks=[0, 2.5, 5, 6],
+              yticks=[0.15, 0.4, 0.65])
+    for ax in (left, right):
+        ax.legend(loc='lower center', bbox_to_anchor=(0.5, 1), ncol=2,
+                  fontsize=9, columnspacing=0.9)
+    collisions = hs.check_overlaps(fig)
+    if collisions:
+        raise ValueError(collisions)
+    save(fig, 'breaking', 'At water speed 0.8, slowing the crest from 1 to 0.9 '
+         'raises the index through 0.855. A rise rate of 0.4 meets the falling '
+         'limit at scaled age 2.5 and remains above it thereafter.')
+    # The SVG writer leaves indentation on otherwise empty lines.
+    svg = docs/'figures/breaking.svg'
+    svg.write_text(''.join(line for line in svg.read_text().splitlines(keepends=True)
+                           if line.strip()))
+
 geometry()
+breaking()
 transfer()
 crests()
 limits()

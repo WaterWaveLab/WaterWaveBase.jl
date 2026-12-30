@@ -2,7 +2,13 @@
 
 module ReaderTests
 
-using Test, Aqua, Documenter, WaterWaveBase
+using Test, Aqua, Documenter, ExplicitImports, WaterWaveBase
+
+@testset "Explicit imports" begin
+    @test isnothing(check_no_implicit_imports(WaterWaveBase))
+    @test isnothing(check_no_stale_explicit_imports(WaterWaveBase))
+    @test isnothing(check_all_explicit_imports_are_public(WaterWaveBase))
+end
 
 help_text(name) = string(Base.Docs.doc(Base.Docs.Binding(WaterWaveBase, name)))
 

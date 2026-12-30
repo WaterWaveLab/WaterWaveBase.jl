@@ -21,4 +21,4 @@ Use this guide when calling or extending `WaterWaveBase.jl` without opening the 
 
 ## Tutorials and verification
 
-Four self-contained tutorials live in `docs/examples/` (`tut_shoaling.jl`, `tut_regime.jl`, `tut_solver.jl`, `tut_precision.jl`) and mirror the online documentation at `https://waterwavelab.org/docs/WaterWaveBase/`. Verify any change with `julia --startup-file=no --project=. -e 'using Pkg; Pkg.test()'` and `make tutorials`.
+Five self-contained tutorials live in `docs/examples/` (`tut_shoaling.jl`, `tut_regime.jl`, `tut_solver.jl`, `tut_precision.jl`, `tut_breaking.jl`) and mirror the online documentation at `https://waterwavelab.org/docs/WaterWaveBase/`. Verify any change with `julia --startup-file=no --project=. -e 'using Pkg; Pkg.test()'` and `make tutorials`.

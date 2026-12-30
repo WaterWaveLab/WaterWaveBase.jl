@@ -16,7 +16,8 @@ def fig_to_rgb(fig):
     return np.ascontiguousarray(buf[:, :, :3])
 
 
-def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
+def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False,
+             preserve_background=False):
     """Save equal-shape uint8 RGB frames as an optimized looping house-style GIF."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -42,6 +43,15 @@ def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
         Image.fromarray(fr, mode="RGB").quantize(palette=palette_img, dither=dither_mode)
         for fr in frames
     ]
+
+    if preserve_background:
+        # Restore the top-left paper colour after quantisation. Median cut
+        # groups some antialiased pixels with the otherwise flat canvas.
+        for frame in paletted:
+            palette = frame.getpalette()
+            slot = 3 * frame.getpixel((0, 0))
+            palette[slot:slot+3] = frames[0][0, 0].tolist()
+            frame.putpalette(palette)
 
     with tempfile.TemporaryDirectory() as tmp:
         raw_gif = Path(tmp) / "raw.gif"

@@ -2,7 +2,7 @@
 #import "/WaterWaveDocs/manual.typ": *
 = Guided tutorials <tutorials>
 
-The four tutorials in this chapter walk through complete scientific and computational decisions using `WaterWaveBase` alone. Each tutorial begins with a hand-checkable prediction, confronts intuition with exact computation, breaks one realistic assumption so that a guardrail catches it, recovers cleanly and closes with a boundary check and real-record checklist. Every program matches its online page line for line and runs inside one shared Julia session.
+The five tutorials in this chapter use `WaterWaveBase` alone. Each tutorial begins with a hand-checkable prediction, confronts intuition with exact computation, breaks one realistic assumption so that a guardrail catches it, recovers cleanly and closes with a boundary check and real-record checklist. Every program matches its online page line for line and runs inside one shared Julia session.
 
 == Tutorial 1: Shoaling a swell from ocean to beach <tutorial-shoaling>
 
@@ -20,11 +20,11 @@ Step 2 sweeps fixed frequency shoreward. Although the crest speed falls monotoni
 
 #animation("tut_shoaling_anim",placement:none,width:98%,caption:[Four key snapshots of a $12$ s swell packet shoaling from $200$ m to $2$ m depth, showing the dashed envelope accelerating through the outer-shelf group-speed peak near $40$ m while crests compress nearshore (animated on the online tutorial page).]) <fig-tut_shoaling_anim>
 
-Step 3 tests a $1$ cm laboratory ripple on $5$ cm of fresh water (@minima), where capillary restoring forces follow Thomson's 1871 theory, see #cite(<Craik2005>,supplement:[p. 36]) and #cite(<Whitham1974>,supplement:[p. 403, Eq. (12.1)]). Omitting `density` with nonzero `surface_tension` triggers `ArgumentError`, while mistakenly passing `density = 1.0` with SI surface tension inflates $σ\/ρ$ by $1000$ and multiplies $ω$ by $27.3$.
+Step 3 tests a $1$ cm laboratory ripple on $5$ cm of fresh water (@minima), where capillary restoring forces follow Thomson's 1871 theory, see #cite(<Craik2005>,supplement:[p. 36]) and #cite(<Whitham1974>,supplement:[p. 403, formula (12.1)]). Omitting `density` with nonzero `surface_tension` triggers `ArgumentError`, while mistakenly passing `density = 1.0` with SI surface tension inflates $σ\/ρ$ by $1000$ and multiplies $ω$ by $27.3$.
 
 #example("tut_shoaling-3")
 
-Step 4 rescales to dimensionless solver units with length scale $L_0 = d$, speed scale $U_0 = sqrt(g d)$ and inverse Bond number $B = σ\/(ρ U_0^2 L_0)$, following @scales, @input-scale and #cite(<Lannes2013>,supplement:[p. 13, Eq. (1.17)]), reproducing the SI group speed to machine precision.
+Step 4 rescales to dimensionless solver units with length scale $L_0 = d$, speed scale $U_0 = sqrt(g d)$ and inverse Bond number $B = σ\/(ρ U_0^2 L_0)$, following @scales, @input-scale and #cite(<Lannes2013>,supplement:[p. 13, formula (1.17)]), reproducing the SI group speed to machine precision.
 
 #example("tut_shoaling-4")
 
@@ -40,7 +40,7 @@ A coastal buoy in $d = 10$ m depth records a wind sea with peak period $T_p = 7$
 
 #example("tut_regime-1")
 
-Step 2 builds an $80$-mode discrete Pierson–Moskowitz spectrum, see #cite(<Holthuijsen2007>,supplement:[p. 158, Eq. (6.3.13)]), over $[0.5 ω_p, 4 ω_p]$ and submits it to #name("check_regime") for `:serre` (@refuse and @shares). Strict mode raises #name("RegimeValidityError") because $11.7$ per cent of total variance travels with more than $10$ per cent speed error, recommending `:improved_serre`, the improved-dispersion system of #cite(<Clamond2015c>,supplement:[pp. 249–251]).
+Step 2 builds an $80$-mode discrete Pierson–Moskowitz spectrum, see #cite(<Holthuijsen2007>,supplement:[p. 158, formula (6.3.13)]), over $[0.5 ω_p, 4 ω_p]$ and submits it to #name("check_regime") for `:serre` (@refuse and @shares). Strict mode raises #name("RegimeValidityError") because $11.7$ per cent of total variance travels with more than $10$ per cent speed error, recommending `:improved_serre`, the improved-dispersion system of #cite(<Clamond2015c>,supplement:[pp. 249–251]).
 
 #example("tut_regime-2")
 
@@ -52,7 +52,7 @@ Step 3 compares all five built-in models and confirms that `:improved_serre` pas
 
 #drawing("tut_regime",placement:none,width:98%,caption:[Left: $80$-mode $7$ s Pierson–Moskowitz variance spectrum in $10$ m water shaded by Serre–Green–Naghdi speed error across the full band up to $k d approx 13.1$, showing the peak inside the safe band while $11.7$ per cent of variance lies in the refused tail. Right: warning and refusal variance shares across all five built-in models and custom BBM against the $10$ per cent threshold.]) <fig-tut_regime>
 
-Step 4 passes a custom regularized Benjamin–Bona–Mahony (BBM) dispersion error function ($c\/c_0 = 1\/(1 + (k d)^2\/6)$, introduced in #cite(<Peregrine1966>,supplement:[p. 322, Eq. (3)]) and analysed in #cite(<Benjamin1972a>,supplement:[pp. 48, 54, 57, Eqs. (1.2), (2.19) and (2.25)]), giving $26.9$ per cent refusal and $63.5$ per cent warning compared with $51.7$ and $92.6$ per cent for the unidirectional long-wave equation of #cite(<Korteweg1895>,supplement:[p. 428])) directly into #name("check_regime"), checks Miche's limiting wave height (see #cite(<Holthuijsen2007>,supplement:[p. 189, Eq. (6.4.19)]), #cite(<Williams1981>,supplement:[pp. 140, 162–163]) and @height) and contrasts #name("ParametricSurface") on #name("BoundedBasinDomain") with #name("OverturningSurfaceError") on folded graphs.
+Step 4 passes a custom regularized Benjamin–Bona–Mahony (BBM) dispersion error function ($c\/c_0 = 1\/(1 + (k d)^2\/6)$, introduced in #cite(<Peregrine1966>,supplement:[p. 322, formula (3)]) and analysed in #cite(<Benjamin1972a>,supplement:[pp. 48, 54, 57, Eqs. (1.2), (2.19) and (2.25)]), giving $26.9$ per cent refusal and $63.5$ per cent warning compared with $51.7$ and $92.6$ per cent for the unidirectional long-wave equation of #cite(<Korteweg1895>,supplement:[p. 428])) directly into #name("check_regime"), checks Miche's limiting wave height (see #cite(<Holthuijsen2007>,supplement:[p. 189, formula (6.4.19)]), #cite(<Williams1981>,supplement:[pp. 140, 162–163]) and @height) and contrasts #name("ParametricSurface") on #name("BoundedBasinDomain") with #name("OverturningSurfaceError") on folded graphs.
 
 #example("tut_regime-4")
 
@@ -64,7 +64,7 @@ Step 5 checks exact invariance under a large $k = 0$ mean offset and shows that 
 
 == Tutorial 3: Building a symmetric, differentiable solver <tutorial-solver>
 
-Consider a $16$-site periodic focusing wave-envelope lattice $dif u_j\/dif t = i[(u_(j+1) - 2 u_j + u_(j-1))\/h^2 + γ |u_j|^2 u_j]$, a discrete counterpart of the cubic nonlinear Schrödinger envelope equation derived in #cite(<Zakharov1968>,supplement:[p. 192, Eqs. (2.8)–(2.9)]) and #cite(<Hasimoto1972>,supplement:[p. 807, Eq. (4.5)]). Step 1 wraps it in #name("AbstractWaveProblem"), #name("AbstractWaveState") and #name("EnvelopeSurface"), declares #name("PhaseRotation"), #name("SpatialReflection") and #name("TimeReversal"), and checks equivariance (@solver and @symmetries).
+Consider a $16$-site periodic focusing wave-envelope lattice $dif u_j\/dif t = i[(u_(j+1) - 2 u_j + u_(j-1))\/h^2 + γ |u_j|^2 u_j]$, a discrete counterpart of the cubic nonlinear Schrödinger envelope equation derived in #cite(<Zakharov1968>,supplement:[p. 192, Eqs. (2.8)–(2.9)]) and #cite(<Hasimoto1972>,supplement:[p. 807, formula (4.5)]). Step 1 wraps it in #name("AbstractWaveProblem"), #name("AbstractWaveState") and #name("EnvelopeSurface"), declares #name("PhaseRotation"), #name("SpatialReflection") and #name("TimeReversal"), and checks equivariance (@solver and @symmetries).
 
 #example("tut_solver-1")
 
@@ -102,7 +102,7 @@ Step 2 monitors a `Float32` #name("PeriodicBoxDomain") with #name("spectral_tail
 
 #animation("tut_precision_anim",placement:none,width:98%,caption:[Four stages of spectral steepening as the decay parameter falls from $0.25$ to $0.04$: once the shaded upper-third spectral tail exceeds $1$ per cent, automatic escalation promotes `Float32` to `Float64` without mutating the original domain (animated on the online tutorial page).]) <fig-tut_precision_anim>
 
-Step 3 solves an ill-conditioned $2 × 2$ linear system across $κ = 400$, $4 × 10^4$ and $4 × 10^6$ beside #name("conditioning_error_bound") (@conditioning and #cite(<Higham2002>,supplement:[pp. 120–121, Theorem 7.2])), then verifies that $κ = 10^(13)$ requires $58$ significand bits and jumps directly from `Float32` to `BigFloat`.
+Step 3 solves an ill-conditioned $2 × 2$ linear system across $κ = 400$, $4 × 10^4$ and $4 × 10^6$ beside #name("conditioning_error_bound") (@conditioning and #cite(<Higham2002>,supplement:[pp. 120–121, Thm. 7.2])), then verifies that $κ = 10^(13)$ requires $58$ significand bits and jumps directly from `Float32` to `BigFloat`.
 
 #example("tut_precision-3")
 
@@ -117,3 +117,61 @@ Step 4 extends `WaterWaveBase.escalate_precision` on a custom solver pair and ru
 Step 5 tests a GPU-only ladder `(Float32, Float64)` at $κ = 10^(13)$ (verifying `:exhausted`), confirms that #name("escalate_precision") refuses precision narrowing with `ArgumentError`, and promotes #name("BoundedBasinDomain") and #name("CoastalGridDomain"). In production runs, widen clocks and global invariants with #name("accumulator_precision"), calibrate `backward_factor` (see #cite(<Higham2002>,supplement:[pp. 120–121])), check `:exhausted` before trusting high-$κ$ solves and store perturbation elevation rather than total depth over deep water (see #cite(<Klower2020>,supplement:[pp. 12–15])).
 
 #example("tut_precision-5")
+
+#pagebreak(weak:true)
+== Tutorial 5: When should a solver start dissipating energy? <tutorial-breaking>
+
+A slope can signal breaking before the rise rate does. Decide when to start the clock and swap detectors in one solver. Run the five steps together. Both records use metres and seconds.
+
+*Step 1. Catch a focusing crest.* Compare water speed $u_x = 4$ and crest speed $c_x = 4 - 0.65 t$ in one frame (@breaking-crest and #cite(<Banner2014>)). One second before equality, $4\/4.65 approx 0.860$ exceeds the midpoint $0.855$ of the deep and intermediate water band in #cite(<Barthelemy2018>,supplement:[pp. 475–476 and 483]). Predict the first flagged sample.
+
+#example("tut_breaking-1")
+
+The lead is a fifth of this five-second period. Speed equality alone cannot prove overturning. Excess pressure $p$ and energy per volume $E$ in Pa give $1 + p\/E = 1.1$. Transverse motion changes only the norm.
+
+#drawing("tut_breaking",placement:none,width:81%,caption:[The crest flag leads speed equality by one second. On the beach the rise passes the Breaking Celerity Index (BCI) for a current of $+0.6$ m/s but stays below it for $-0.6$ m/s.]) <fig-tut_breaking>
+
+#pagebreak(weak:true)
+*Step 2. Reverse the current on a shoaling beach.* Prescribe a pulse with centre $X$, speed $c = X'$, amplitude $A$ and width $w$ over a slope. With $q = (x-X)\/w$, let
+$ η = A exp(-q^2\/2), quad d = 2.3 - x\/10, quad H = d + η. $
+At fixed $x$, differentiation gives $q_t = -(c + q w')\/w$ and $η_t = exp(-q^2\/2)(A' - A q q_t)$. The descending slope $-η_x = q η \/ w$ is largest at $q = 1$ because the derivative of $q exp(-q^2\/2)$ changes sign there. Only now substitute $x = X + w$. With $A' = 0.1$ and $w' = -0.18$, the rise is $exp(-1\/2)(0.1 + A(c - 0.18)\/w)$. Differentiating along the moving point would miss most of it.
+
+Here $d$ is still-water depth and $H$ total depth. The code uses `ref` for the reference velocity $u_α$ and `u` for the horizontal particle speed at the crest. The index of #cite(<DAlessandro2008>,supplement:[pp. 1177–1178]) uses $H$ in $"BCI" = (sqrt(g H)-u_α)\/1.47$ and $d$ in $tan φ_b = "BCI"\/sqrt(g d)$ (@breaking-bci). Reversing the reference velocity raises the threshold by $1.2\/1.47$ m/s for the same wave.
+
+#example("tut_breaking-2")
+
+#pagebreak(weak:true)
+*Step 3. Start the clock only after detection.* Every rise falls short of the fresh threshold $0.65 sqrt(g H)$. The slope first reaches $0.35$ at $1.55$ s. Start the clock there. At fixed depth the coefficient $γ$ falls linearly toward $0.15$ over $5 sqrt(H\/g)$. Each sample uses its current total depth in place of the still-water depth of #cite(<Kennedy2000>,supplement:[p. 40]). Both tests count equality. Pass $abs(η_t)$ to recover the two-sided convention of #cite(<Kazolea2018a>,supplement:[p. 20]) and #cite(<Kazolea2024>,supplement:[§2.4]) in place of the signed rise (@breaking-age).
+
+#example("tut_breaking-3")
+
+After grouping adjacent flagged cells, #name("zone_froude") compares the largest and smallest total depths (@breaking-froude). For a possible turbulent roller, retain the stronger of two example zones when $"Fr" gt.eq.slant 1.3$ and set aside the weak, nearly uniform front. This cutoff is a solver choice. The optional `froude_onset` adds a trigger and cannot veto a flag.
+
+#drawing("tut_breaking_criteria",placement:none,width:98%,caption:[The falling limit meets the scaled rise after the slope starts the clock. The bars mark the active samples. The tracked rate joins at $2.60$ s, followed by the crest ratio at $3.35$ s and the following-current BCI at $3.75$ s.]) <fig-tut_breaking_criteria>
+
+#pagebreak(weak:true)
+*Read the moving front.* The animation assigns the crest a particle speed of $2$ m/s. Each forward cell uses its own slope and signed rise, with one clock shared across the front. The prescribed pulse compares the tests under controlled inputs. It does not solve the free-surface equations or validate a deep-water threshold on a sloping bed.
+
+#animation("tut_breaking_anim",placement:none,width:98%,caption:[The circle marks the crest and the square the steepest front point. The red segment marks active cells. The four frames show the initial profile, the first slope flag, the first tracked rate flag and the final sample. The online animation traces the crest ratio, rise divided by the following-current BCI and the ageing rate coefficient.]) <fig-tut_breaking_anim>
+
+*Why is the middle ratio still below one?* At $2.60$ s the rise is about $0.69$ times the BCI, so the BCI test still fails. The rate test compares $η_t \/ sqrt(g H)$ with $γ$ instead. Its falling limit has just met the scaled rise. The two flags refer to the same observation and answer different questions.
+
+The clock belongs to the tracked front. Cells that enter it share its age. In this record the slope stays high until the final frame. A solver decides when a front ends and starts a new clock for its successor. The last step tests that reset.
+
+*Check the moving section with a fixed gauge.* Hold $x$ fixed at the current value of $X + w$ and take the difference of the elevations at $t + h$ and $t - h$, divided by $2 h$. Repeat at the next station. Taking the difference between the two moving squares would give only $A' exp(-1\/2)$.
+
+#pagebreak(weak:true)
+*Step 4. Swap detectors in one solver.* Wrap an #name("AbstractBreakingCriterion") in an #name("AbstractBreakingModel"). The query #name("breaking_model") returns the closure and #name("breaking_criterion") retrieves its rule. The method for #name("breaking_onset") selects the inputs by dispatch. To compare first detections, start each sample at age zero. For continuation the solver passes `age` through `options`.
+
+#example("tut_breaking-4")
+
+All three precisions agree. Sample $i$ occurs at $(i - 1)\/20$ seconds. The loss of one per cent at a flagged sample is a test of the connection. A physical closure must supply its own dissipation law (@breaking-closure).
+
+#pagebreak(weak:true)
+*Step 5. Reject bad data and check a field.* At unit gravity and depth, a slope of $0.2$ leaves only the rate test. A rise of $0.4$ sustains the old front, $0.1$ fails and $0.4$ cannot start a fresh front. Then reject four bad inputs. Each row samples one time on the moving transect. The columns reverse the reference current.
+
+#example("tut_breaking-5")
+
+Before enabling breaking in a solver, check four things. First, match units, velocity frames and the sign of the rate. Second, exclude dry cells and distinguish total from still-water depth. Third, check the equality rules and reset the age for each new front. Fourth, compare scalar and field masks and check the energy removed by the chosen closure independently.
+
+Use the $81$ rows of `tut_breaking.csv` to find the first disagreement. A late first flag changes every later age.

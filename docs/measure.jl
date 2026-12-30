@@ -281,6 +281,18 @@ function measure()
             println(io,join((b,k,speeds(k,1.,b)...),','))
         end
     end
+    open(joinpath(@__DIR__, "data", "breaking.csv"), "w") do io
+        println(io, credit)
+        println(io, "crest_speed,index,threshold,age,rate_threshold,rate")
+        crest = BarthelemyBannerCriterion()
+        zone = KazoleaRicchiutoCriterion()
+        for j in 0:60
+            c, age = (160 + j) / 200, j / 10
+            a = breaking_onset(crest, 0.8, c)
+            b = breaking_onset(zone, 0.2, 0.4, 1, 1; age)
+            println(io, join((c, a.index, a.threshold, age, b.rate_threshold, b.rate), ','))
+        end
+    end
     measure_tutorials(credit)
 end
 include("measure_tutorials.jl")

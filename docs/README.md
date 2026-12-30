@@ -20,13 +20,13 @@ make check
 
 ## Run tutorials and regenerate measurements
 
-Run all four progressive tutorials directly in Julia:
+Run all five progressive tutorials, including the [animated breaking tutorial](src/tutorial-breaking.md), with this command.
 
 ```sh
 make tutorials
 ```
 
-Recompute `docs/numbers.json`, all CSV datasets under `docs/data/` and all SVG figures under `docs/figures/` from scratch:
+Recompute `docs/numbers.json`, all CSV datasets under `docs/data/` and all SVG figures and looping GIFs under `docs/figures/` with the following command.
 
 ```sh
 make measure

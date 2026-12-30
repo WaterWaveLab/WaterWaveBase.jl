@@ -3,6 +3,26 @@ module ManualTests
 using Test, WaterWaveBase
 include("../docs/measure.jl")
 
+@testset "Breaking tutorial, fixed gauges and event times" begin
+    b = BreakingTutorial
+    s = b.shore
+    # Differentiate the prescribed pulse at a fixed point, even though
+    # the station at which we read the derivative changes between samples.
+    pulse(x, t) = (0.32 + 0.1t) * exp(-0.5 * ((x - (3 + 4t - t^2/4)) / (1.1 - 0.18t))^2)
+    for i in (1, 32, 53, 68, 76, 81)
+        x, t, h = s.X[i] + s.w[i], s.t[i], 1e-6
+        @test s.H[i] ≈ 2.3 - x/10 + pulse(x, t)
+        @test s.rate[i] ≈ (pulse(x, t+h) - pulse(x, t-h))/(2h) rtol=1e-8
+        @test s.slope[i] ≈ (pulse(x-h, t) - pulse(x+h, t))/(2h) rtol=1e-8
+    end
+    @test b.lead == 0.2
+    @test b.ending.loss == [0.01, 0, 0]
+    @test (s.t[b.start], s.t[b.joined]) == (1.55, 2.6)
+    @test all(iszero, b.age_s[1:b.start])
+    @test all(b.tracked.rate_triggered[b.joined:end])
+    @test (count(b.line.breaking), count(b.following.breaking), count(b.opposing.breaking)) == (14, 6, 0)
+end
+
 @testset "The two velocities, flux and pressure jump at one point" begin
     slope, second, V, W = 3//4, -125//64, 1, 2
     J = 5//4

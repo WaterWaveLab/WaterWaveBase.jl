@@ -1,5 +1,5 @@
 # Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
-# Deterministic datasets for the four WaterWaveBase tutorial figures.
+# Deterministic datasets for the five WaterWaveBase tutorial figures.
 function measure_tutorials(credit::AbstractString)
     g = standard_gravity()
 
@@ -151,4 +151,30 @@ function measure_tutorials(credit::AbstractString)
                     κ, isfinite(e32) ? e32 : -1.0, e64, isfinite(b32) ? b32 : -1.0)
         end
     end
+
+    # Tutorial 5 reads the very same arrays as the five worked examples.
+    BreakingTutorial.write_record(joinpath(@__DIR__, "data", "tut_breaking.csv"), credit)
+end
+
+module BreakingTutorial
+redirect_stdout(devnull) do
+    include("examples/tut_breaking.jl")
+end
+
+function write_record(path, credit)
+    s = shore
+    open(path, "w") do io
+        println(io, credit)
+        println(io, "t,X,c,A,w,d,H,g,u,u_ref,slope,rate,Bx,bci,undertow_bci,age,gamma,limit,crest_flag,bci_flag,slope_flag,rate_flag,active")
+        for i in eachindex(s.t)
+            row = (s.t[i], s.X[i], s.c[i], s.A[i], s.w[i], s.d[i], s.H[i],
+                   s.g, s.u, s.ref, s.slope[i], s.rate[i], line.index[i],
+                   following.bci[i], opposing.bci[i], age_s[i], tracked.gamma[i],
+                   tracked.rate_threshold[i], Int(line.breaking[i]), Int(following.breaking[i]),
+                   Int(tracked.slope_triggered[i]), Int(tracked.rate_triggered[i]),
+                   Int(tracked.breaking[i]))
+            println(io, join(row, ','))
+        end
+    end
+end
 end
