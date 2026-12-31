@@ -138,13 +138,14 @@ Browse the searchable web pages and plain-text mirror at
 [waterwavelab.org/docs/WaterWaveBase](https://waterwavelab.org/docs/WaterWaveBase/),
 read the full mathematical manual ([manual.pdf](https://waterwavelab.org/docs/WaterWaveBase/manual.pdf))
 or inspect its Typst source in [docs/manual/manual.typ](docs/manual/manual.typ).
-Five self-contained, assertion-checked tutorials live in
-[docs/examples/tut_shoaling.jl](docs/examples/tut_shoaling.jl),
-[docs/examples/tut_regime.jl](docs/examples/tut_regime.jl),
-[docs/examples/tut_solver.jl](docs/examples/tut_solver.jl),
-[docs/examples/tut_precision.jl](docs/examples/tut_precision.jl) and
-[docs/examples/tut_breaking.jl](docs/examples/tut_breaking.jl).
-Run all five with `make tutorials`. The [animated breaking tutorial](https://waterwavelab.org/docs/WaterWaveBase/tutorial-breaking.html) shows when each detector first flags the same shoaling wave.
+Five self-contained, assertion-checked tutorials cover
+[shoaling](https://waterwavelab.org/docs/WaterWaveBase/tutorial-shoaling.html),
+[regime checks](https://waterwavelab.org/docs/WaterWaveBase/tutorial-regime.html),
+[solver verification](https://waterwavelab.org/docs/WaterWaveBase/tutorial-solver.html),
+[mixed precision](https://waterwavelab.org/docs/WaterWaveBase/tutorial-precision.html) and
+[breaking onset](https://waterwavelab.org/docs/WaterWaveBase/tutorial-breaking.html),
+with runnable scripts in `docs/examples/` (run all five with `make tutorials`).
+The [animated breaking tutorial](https://waterwavelab.org/docs/WaterWaveBase/tutorial-breaking.html) shows when each detector first flags the same shoaling wave.
 See [docs/README.md](docs/README.md) to build the manual
 and regenerate measurements, [docs/agent/SKILL.md](docs/agent/SKILL.md) for
 the compact AI-agent guide, [VALIDATION.md](VALIDATION.md) for verification
