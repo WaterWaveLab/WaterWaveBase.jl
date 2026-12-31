@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.1.4
+
+Link all five tutorials in `README.md` to their rendered pages on
+`waterwavelab.org`, update installation instructions for Julia's `General`
+registry, run the fifth breaking-onset tutorial (`tut_breaking.jl`) in automated
+tests, and collect Linux stable test coverage with Codecov upload.
+
 ## 0.1.3
 
 Add three wave-breaking criteria for a tracked crest, a shallow front and a

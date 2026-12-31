@@ -14,14 +14,13 @@ Use Julia 1.10 or later. Start Julia in any folder and paste these lines once.
 
 ```julia
 using Pkg
-Pkg.Registry.add("General")
-Pkg.Registry.add(Pkg.RegistrySpec(
-    url="https://github.com/WaterWaveLab/WaterWaveRegistry.git"))
 Pkg.activate("WaterWaveLab"; shared = true)
 Pkg.add("WaterWaveBase")
 ```
 
-From then on start Julia with `julia --project=@WaterWaveLab`.
+From then on start Julia with `julia --project=@WaterWaveLab`. Sibling libraries
+not yet in `General` are available by also adding
+`https://github.com/WaterWaveLab/WaterWaveRegistry.git`.
 
 ## A wave in deep water
 
